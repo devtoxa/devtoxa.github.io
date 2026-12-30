@@ -28,6 +28,9 @@
   .site-header nav{margin-left:auto;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
   .site-header nav a{font-size:13px;font-weight:600;color:var(--ink)}
   .site-header nav a:hover{text-decoration:underline;text-underline-offset:3px}
+  .site-header nav a[aria-current="true"]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+  h2.section:focus{outline:none}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   .site-header .nav-btn{padding:5px 10px;border:1px solid var(--ink);background:var(--ink);
     color:#fff;font-weight:700;border-radius:3px}
   .site-header .nav-btn:hover{background:#333;text-decoration:none}
@@ -191,9 +194,9 @@
         <span class="tag">RSS</span><span class="tag">GitHub Actions</span>
       </div>
       <div class="links">
-        <a class="btn" href="https://devtoxa.github.io/drop_radar/app/">앱 열기 ↗</a>
-        <a class="btn ghost" href="https://devtoxa.github.io/drop_radar/">소개 · RSS</a>
-        <a class="btn ghost" href="https://github.com/devtoxa/drop_radar" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://devtoxa.github.io/drop_radar/app/" target="_blank" rel="noopener">앱 열기 ↗</a>
+        <a class="btn ghost" href="https://devtoxa.github.io/drop_radar/" target="_blank" rel="noopener">소개 · RSS ↗</a>
+        <a class="btn ghost" href="https://github.com/devtoxa/drop_radar" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </div>
     <div class="radar" aria-hidden="true">
@@ -201,7 +204,7 @@
     </div>
   </article>
 
-  <h2 class="section" id="archive">아카이브</h2>
+  <h2 class="section" id="archive" tabindex="-1">아카이브</h2>
   <p class="section-note">PDF로 정리해 보관 중인 기록을 카테고리별로 검색하고 바로 열어볼 수 있습니다.</p>
   <article class="archive project" data-kind="live" data-search="chatgpt 대화 아카이브 pdf archive 프롬프트 기록 2023 2026 카테고리 검색 뷰어">
     <div>
@@ -213,9 +216,9 @@
         <span class="tag">Static Site</span><span class="tag">GitHub Pages</span>
       </div>
       <div class="links">
-        <a class="btn" href="https://devtoxa.github.io/chatgpt-pdf/">아카이브 열기 ↗</a>
-        <a class="btn ghost" href="https://devtoxa.github.io/chatgpt-pdf/#/master">전체 인덱스 PDF</a>
-        <a class="btn ghost" href="https://github.com/devtoxa/chatgpt-pdf" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://devtoxa.github.io/chatgpt-pdf/" target="_blank" rel="noopener">아카이브 열기 ↗</a>
+        <a class="btn ghost" href="https://devtoxa.github.io/chatgpt-pdf/#/master" target="_blank" rel="noopener">전체 인덱스 PDF ↗</a>
+        <a class="btn ghost" href="https://github.com/devtoxa/chatgpt-pdf" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </div>
     <dl class="archive-stats">
@@ -226,7 +229,7 @@
     </dl>
   </article>
 
-  <h2 class="section" id="live">배포된 프로젝트</h2>
+  <h2 class="section" id="live" tabindex="-1">배포된 프로젝트</h2>
   <p class="section-note">지금 바로 접속해서 써볼 수 있는 프로젝트입니다.</p>
   <div class="grid" id="liveGrid">
 
@@ -236,8 +239,8 @@
       <p>Clerk 로그인 + Supabase 데이터로 동작하는 게시판. 공지·글 목록·조회·좋아요까지 구현된 서버형 Next.js 앱입니다.</p>
       <div class="tags"><span class="tag">Next.js 16</span><span class="tag">Supabase</span><span class="tag">Clerk</span></div>
       <div class="card-links">
-        <a href="https://08boardsupabase.vercel.app">열기 ↗</a>
-        <a class="sub" href="https://github.com/devtoxa/08_board_supabase" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://08boardsupabase.vercel.app" target="_blank" rel="noopener">열기 ↗</a>
+        <a class="sub" href="https://github.com/devtoxa/08_board_supabase" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </article>
 
@@ -247,8 +250,8 @@
       <p>Clerk로 로그인하고 Supabase에 글과 이미지를 저장하는 블로그 게시판 예제입니다.</p>
       <div class="tags"><span class="tag">Next.js 16</span><span class="tag">Supabase</span><span class="tag">Clerk</span></div>
       <div class="card-links">
-        <a href="https://07-blog-supabase.vercel.app">열기 ↗</a>
-        <a class="sub" href="https://github.com/devtoxa/07_blog_supabase" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://07-blog-supabase.vercel.app" target="_blank" rel="noopener">열기 ↗</a>
+        <a class="sub" href="https://github.com/devtoxa/07_blog_supabase" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </article>
 
@@ -258,8 +261,8 @@
       <p>Context API로 상태를 관리하는 할 일 앱. 추가·상세 보기와 새로고침 후에도 남는 localStorage 저장을 구현했습니다.</p>
       <div class="tags"><span class="tag">Next.js 16</span><span class="tag">Context API</span><span class="tag">localStorage</span></div>
       <div class="card-links">
-        <a href="https://devtoxa.github.io/02_todos_context/">열기 ↗</a>
-        <a class="sub" href="https://github.com/devtoxa/02_todos_context" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://devtoxa.github.io/02_todos_context/" target="_blank" rel="noopener">열기 ↗</a>
+        <a class="sub" href="https://github.com/devtoxa/02_todos_context" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </article>
 
@@ -269,8 +272,8 @@
       <p>같은 할 일 앱을 Zustand(persist)로 다시 구현한 버전. Context 버전과 상태 관리 방식을 비교할 수 있습니다.</p>
       <div class="tags"><span class="tag">Next.js 16</span><span class="tag">Zustand</span><span class="tag">localStorage</span></div>
       <div class="card-links">
-        <a href="https://devtoxa.github.io/02_todos_zustand/">열기 ↗</a>
-        <a class="sub" href="https://github.com/devtoxa/02_todos_zustand" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://devtoxa.github.io/02_todos_zustand/" target="_blank" rel="noopener">열기 ↗</a>
+        <a class="sub" href="https://github.com/devtoxa/02_todos_zustand" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </article>
 
@@ -280,8 +283,8 @@
       <p>전기·조명·철물 가게 재고관리 시스템의 프로토타입 설계문서. PRD·API 명세·화면설계·DB 설계를 웹으로 정리했습니다.</p>
       <div class="tags"><span class="tag">프로토타입</span><span class="tag">설계문서</span><span class="tag">Spring Boot</span><span class="tag">FastAPI</span></div>
       <div class="card-links">
-        <a href="https://devtoxa.github.io/neon/">열기 ↗</a>
-        <a class="sub" href="https://github.com/devtoxa/neon" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://devtoxa.github.io/neon/" target="_blank" rel="noopener">열기 ↗</a>
+        <a class="sub" href="https://github.com/devtoxa/neon" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </article>
 
@@ -291,8 +294,8 @@
       <p>브라우저에서 MIDI 파일을 피아노 롤로 보고 직접 연주까지 할 수 있는 웹 앱입니다. Tone.js 사운드, 자동 재생·위치 이동, 로컬 MIDI 파일 추가를 지원합니다.</p>
       <div class="tags"><span class="tag">React 19</span><span class="tag">Vite</span><span class="tag">Tone.js</span><span class="tag">MIDI</span></div>
       <div class="card-links">
-        <a href="https://devtoxa.github.io/project-freetempo/">열기 ↗</a>
-        <a class="sub" href="https://github.com/devtoxa/project-freetempo" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://devtoxa.github.io/project-freetempo/" target="_blank" rel="noopener">열기 ↗</a>
+        <a class="sub" href="https://github.com/devtoxa/project-freetempo" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </article>
 
@@ -302,14 +305,14 @@
       <p>Freetempo 2 — 피아노 노트와 BPM 진행을 보여주는 React 웹 앱입니다.</p>
       <div class="tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">음악</span></div>
       <div class="card-links">
-        <a href="https://devtoxa.github.io/project-freetempo2/">열기 ↗</a>
-        <a class="sub" href="https://github.com/devtoxa/project-freetempo2" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://devtoxa.github.io/project-freetempo2/" target="_blank" rel="noopener">열기 ↗</a>
+        <a class="sub" href="https://github.com/devtoxa/project-freetempo2" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </article>
 
   </div>
 
-  <h2 class="section" id="repos">공개 저장소</h2>
+  <h2 class="section" id="repos" tabindex="-1">공개 저장소</h2>
   <p class="section-note">배포본은 없지만 소스코드가 공개된 프로젝트입니다.</p>
   <div class="grid" id="repoGrid">
 
@@ -368,7 +371,10 @@
   const chips = [...document.querySelectorAll('.chip')];
   const cards = [...document.querySelectorAll('.project')];
   const empty = document.getElementById('empty');
+  const navLinks = [...document.querySelectorAll('.site-header nav a[href^="#"]')];
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let filter = 'all';
+
   function apply(){
     const term = q.value.trim().toLowerCase();
     let shown = 0;
@@ -381,12 +387,83 @@
     }
     empty.classList.toggle('hidden', shown > 0);
   }
-  q.addEventListener('input', apply);
-  chips.forEach(ch => ch.addEventListener('click', () => {
-    filter = ch.dataset.filter;
-    chips.forEach(x => x.setAttribute('aria-pressed', String(x === ch)));
+
+  function setFilter(next){
+    filter = next;
+    chips.forEach(ch => ch.setAttribute('aria-pressed', String(ch.dataset.filter === filter)));
     apply();
-  }));
+  }
+
+  function revealSection(hash){
+    const selectors = {
+      '#archive': '.archive.project',
+      '#live': '.project[data-kind="live"]',
+      '#repos': '.project[data-kind="repo"]'
+    };
+    const selector = selectors[hash];
+    if(!selector) return;
+    const hasVisibleCard = [...document.querySelectorAll(selector)]
+      .some(card => !card.classList.contains('hidden'));
+    if(!hasVisibleCard){
+      q.value = '';
+      setFilter('all');
+    }
+  }
+
+  function setCurrentNav(hash){
+    navLinks.forEach(link => {
+      if(link.getAttribute('href') === hash) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    });
+  }
+
+  function goToSection(hash){
+    revealSection(hash);
+    const target = hash === '#top' ? document.body : document.querySelector(hash);
+    if(!target) return;
+
+    // 메뉴 이동은 뒤로가기 기록을 쌓지 않는다. 주소의 해시만 현재 위치로 교체한다.
+    const nextUrl = hash === '#top'
+      ? location.pathname + location.search
+      : hash;
+    history.replaceState(null, '', nextUrl);
+    setCurrentNav(hash);
+
+    target.scrollIntoView({
+      behavior: reduceMotion.matches ? 'auto' : 'smooth',
+      block: 'start'
+    });
+    if(target !== document.body) target.focus({preventScroll: true});
+  }
+
+  q.addEventListener('input', apply);
+  chips.forEach(ch => ch.addEventListener('click', () => setFilter(ch.dataset.filter)));
+
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', event => {
+      if(event.defaultPrevented || event.button !== 0 ||
+         event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const hash = link.getAttribute('href');
+      if(!hash || hash === '#') return;
+      event.preventDefault();
+      goToSection(hash);
+    });
+  });
+
+  const sectionObserver = new IntersectionObserver(entries => {
+    for(const entry of entries){
+      if(entry.isIntersecting) setCurrentNav('#' + entry.target.id);
+    }
+  }, {rootMargin: '-64px 0px -65% 0px'});
+  ['archive', 'live', 'repos'].forEach(id => {
+    const section = document.getElementById(id);
+    if(section) sectionObserver.observe(section);
+  });
+
+  if(location.hash) {
+    revealSection(location.hash);
+    setCurrentNav(location.hash);
+  }
 </script>
 </body>
 </html>
