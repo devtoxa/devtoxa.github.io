@@ -293,7 +293,8 @@ def main():
     if args.home_file:
         home = parse_categories(Path(args.home_file).read_bytes())
     else:
-        sources = [list_url(0, "", 1)] + HOME_URLS
+        sources = [f"https://m.blog.naver.com/PostList.naver?blogId={BLOG_ID}",
+                   list_url(0, "", 1)] + HOME_URLS
         for url in sources:
             try:
                 raw = fetch(url)
