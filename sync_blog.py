@@ -221,6 +221,20 @@ def post_title(log_no):
     return ""
 
 
+def post_is_public(log_no):
+    """True if the post page still serves a public post (used to keep
+    posts moved into a category the sync does not know yet)."""
+    try:
+        text = fetch(f"https://m.blog.naver.com/{BLOG_ID}/{log_no}")\
+            .decode("utf-8", "ignore")
+    except Exception:  # noqa: BLE001
+        return False
+    if any(k in text for k in ("이웃공개", "비공개 글", "존재하지 않는",
+                               "삭제된 글", "권한이 없")):
+        return False
+    return 'property="og:title"' in text
+
+
 # ---------------------------------------------------------------- state
 def seed_state():
     page = (ROOT / "blog.html").read_text(encoding="utf-8")
@@ -304,17 +318,6 @@ def main():
                       f"parsed {len(parsed)}")
                 if len(parsed) > len(home):
                     home = parsed
-                if len(parsed) < 10:
-                    text = raw.decode("utf-8", "ignore")
-                    for kw in ("parentcategory", "blog-category",
-                               "categoryNo="):
-                        hits = list(re.finditer(re.escape(kw), text,
-                                                re.I))
-                        print(f"  debug {kw}: {len(hits)} hits")
-                        for m in hits[:2]:
-                            snip = text[max(0, m.start() - 100):
-                                        m.start() + 300]
-                            print(f"  debug context: {snip!r}")
             except Exception as e:  # noqa: BLE001
                 print(f"category source failed {url[:80]}: {e}")
             if len(home) >= 10:
@@ -451,9 +454,27 @@ def main():
                 changes.append(f"moved [{old['path']} -> {path}] {title}")
             elif old["category"] != cat["name"]:
                 changes.append(f"moved [{old['category']} -> {path}] {title}")
+        for rp in rss_posts:
+            if rp["logNo"] not in crawled and \
+                    rp["logNo"] not in {p["logNo"] for p in posts}:
+                posts.append({"logNo": rp["logNo"], "title": rp["title"],
+                              "category": rp["category"] or "기타",
+                              "categoryNo": None,
+                              "path": rp["category"] or "기타",
+                              "date": rp["date"]})
+                changes.append(f"kept from RSS [{rp['category']}] "
+                               f"{rp['title']}")
+        kept_ids = {p["logNo"] for p in posts}
         for log_no, old in old_posts.items():
-            if log_no not in crawled:
-                changes.append(f"removed [{old['category']}] {old['title']}")
+            if log_no not in crawled and log_no not in kept_ids:
+                if not args.rss_file and post_is_public(log_no):
+                    posts.append(old)
+                    changes.append(f"kept (still public, unknown "
+                                   f"category) [{old['category']}] "
+                                   f"{old['title']}")
+                else:
+                    changes.append(f"removed [{old['category']}] "
+                                   f"{old['title']}")
         state["posts"] = posts
         if signature is not None:
             state["signature"] = signature
