@@ -10,7 +10,7 @@ devtoxa의 공개·배포된 프로젝트를 한눈에 보는 랜딩 페이지�
 
 아카이브: ChatGPT 대화 아카이브 (https://devtoxa.github.io/chatgpt-pdf/)
 
-배포됨: DropRadar, 08_board_supabase, 07_blog_supabase, 02_todos_context,
+배포됨: 08_board_supabase, 07_blog_supabase, 02_todos_context,
 02_todos_zustand, neon(프로토타입), project-freetempo, project-freetempo2
 
 공개 저장소: neon-project, rss-counter-example, securityboard, java-qwertypiano
