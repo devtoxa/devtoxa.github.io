@@ -1,15 +1,19 @@
-name: Update grass
+name: Update blog archive and grass
 
 on:
   schedule:
     - cron: "0 * * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/grass.yml"
+      - "sync_blog.py"
 
 permissions:
   contents: write
 
 concurrency:
-  group: update-grass
+  group: update-blog
   cancel-in-progress: false
 
 jobs:
@@ -19,68 +23,17 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Update grass.json from Naver RSS
-        run: |
-          python3 - <<'PY'
-          import json
-          import urllib.request
-          import xml.etree.ElementTree as ET
-          from collections import Counter
-          from datetime import timedelta, timezone
-          from email.utils import parsedate_to_datetime
-          from pathlib import Path
-
-          url = "https://rss.blog.naver.com/dev_toxa.xml"
-          request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-          with urllib.request.urlopen(request, timeout=30) as response:
-              root = ET.fromstring(response.read())
-
-          kst = timezone(timedelta(hours=9))
-          counts = Counter()
-          for item in root.findall("./channel/item"):
-              pub_date = item.findtext("pubDate")
-              if not pub_date:
-                  continue
-              date = parsedate_to_datetime(pub_date).astimezone(kst).date().isoformat()
-              counts[date] += 1
-
-          path = Path("grass.json")
-          try:
-              data = json.loads(path.read_text(encoding="utf-8"))
-          except (FileNotFoundError, json.JSONDecodeError):
-              data = {}
-          if not isinstance(data, dict):
-              data = {}
-          data.setdefault("github", [])
-
-          blog = data.get("blog")
-          if not isinstance(blog, dict):
-              blog = {}
-          for date, count in counts.items():
-              # RSS only contains recent posts: keep older dates, and never
-              # lower an existing count when a date is partly outside the feed.
-              try:
-                  existing = int(blog.get(date, 0))
-              except (TypeError, ValueError):
-                  existing = 0
-              blog[date] = max(existing, count)
-          data["blog"] = dict(sorted(blog.items()))
-
-          path.write_text(
-              json.dumps(data, ensure_ascii=False, indent=2) + "\n",
-              encoding="utf-8",
-          )
-          print(f"RSS posts counted: {sum(counts.values())} across {len(counts)} dates")
-          PY
+      - name: Sync Naver blog posts and categories
+        run: python3 sync_blog.py
 
       - name: Commit and push if changed
         run: |
-          if git diff --quiet -- grass.json; then
-            echo "No changes to grass.json; skipping commit."
+          if git diff --quiet -- blog.json blog.html grass.json; then
+            echo "No blog changes; skipping commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add grass.json
-          git commit -m "Update grass"
+          git add blog.json blog.html grass.json
+          git commit -m "Sync Naver blog archive and grass"
           git push
