@@ -303,6 +303,12 @@ def main():
                       f"parsed {len(parsed)}")
                 if len(parsed) > len(home):
                     home = parsed
+                if len(parsed) < 10 and b"categoryNo" in raw:
+                    text = raw.decode("utf-8", "ignore")
+                    for m in list(re.finditer(r"categoryNo", text))[:3]:
+                        snip = clean(text[max(0, m.start() - 120):
+                                          m.start() + 160])
+                        print(f"  categoryNo context: {snip[:280]}")
             except Exception as e:  # noqa: BLE001
                 print(f"category source failed {url[:80]}: {e}")
             if len(home) >= 10:
@@ -383,22 +389,19 @@ def main():
                 gap = (cat.get("count") or 0) - leaf_sum
                 known_direct = sum(1 for p in state["posts"]
                                    if p.get("categoryNo") == cat["no"])
-                if gap <= 0:
-                    continue
-                if gap == known_direct and (cat.get("count") or 0) > 64:
-                    # Only scan the newest pages for a new direct post.
-                    items = crawl_category({**cat, "count": PAGE_SIZE * 2},
-                                           PAGE_SIZE * 2, fetch_page,
-                                           parent_arg=cat["no"])
-                else:
-                    items = crawl_category(cat, cat.get("count"), fetch_page,
-                                           parent_arg=cat["no"])
+                items = crawl_category(cat, cat.get("count"), fetch_page,
+                                       parent_arg=cat["no"])
+                if (cat.get("count") or 0) >= 32 and \
+                        len(items) < (cat.get("count") or 0) * 0.5:
+                    print("  parent crawl too small; aborting rebuild")
+                    ok = False
+                    break
                 direct = [p for p in items if p["logNo"] not in found]
                 print(f"  [{cat['name']} direct] crawled {len(items)}, "
                       f"direct {len(direct)} / gap {gap}")
                 for p in direct:
                     found[p["logNo"]] = (cat, p)
-            if len(found) >= 400:
+            if ok and len(found) >= 400:
                 crawled = found
             else:
                 print(f"crawl total {len(found)} too small; RSS-only sync")
@@ -413,7 +416,8 @@ def main():
                          or "댓글수" in title)
             if old and "댓글수" not in old["title"] and (
                     truncated or old["title"].startswith(title.rstrip("…."))
-                    or title.startswith(old["title"][:20])):
+                    or title.startswith(old["title"][:20])
+                    or title.endswith(old["title"])):
                 title = old["title"]
                 truncated = False
             if log_no in rss_by_id and rss_by_id[log_no]["title"]:
