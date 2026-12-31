@@ -619,16 +619,8 @@
    "date": "2026-12-15"
   },
   {
-   "logNo": "224515993982",
-   "title": "[2026 마이 블로그 리포트] 데이터로 엮어보는 내 블로그 책",
-   "category": "Blog",
-   "categoryNo": "13",
-   "path": "Blog",
-   "date": "2026-12-14"
-  },
-  {
    "logNo": "224515695193",
-   "title": "flutter - spring",
+   "title": "동영상 flutter - spring",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -652,7 +644,7 @@
   },
   {
    "logNo": "224515392006",
-   "title": "flutter - photo list (dio)",
+   "title": "동영상 flutter - photo list (dio)",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -660,7 +652,7 @@
   },
   {
    "logNo": "224515375514",
-   "title": "flutter - photo list",
+   "title": "동영상 flutter - photo list",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -676,7 +668,7 @@
   },
   {
    "logNo": "224515306861",
-   "title": "flutter - todo test",
+   "title": "동영상 flutter - todo test",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -692,7 +684,7 @@
   },
   {
    "logNo": "224514455450",
-   "title": "윈도우11 화면 캡쳐 -> 영상/GIF",
+   "title": "동영상 윈도우11 화면 캡쳐 -> 영상/GIF",
    "category": "Util",
    "categoryNo": "129",
    "path": "Blog > Util",
@@ -740,7 +732,7 @@
   },
   {
    "logNo": "224513456734",
-   "title": "AI 간단한 모션 그래픽 텍스트 애니메이션  영상 만들기",
+   "title": "동영상 AI 간단한 모션 그래픽 텍스트 애니메이션 영상 만들기",
    "category": "Graphics",
    "categoryNo": "117",
    "path": "Blog > Graphics",
@@ -764,7 +756,7 @@
   },
   {
    "logNo": "224512546166",
-   "title": "flutter - Todo03.dart",
+   "title": "동영상 flutter - Todo03.dart",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -772,7 +764,7 @@
   },
   {
    "logNo": "224512481013",
-   "title": "flutter - Todo02.dart",
+   "title": "동영상 flutter - Todo02.dart",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -780,7 +772,7 @@
   },
   {
    "logNo": "224512412274",
-   "title": "flutter - Todo01.dart",
+   "title": "동영상 flutter - Todo01.dart",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -788,7 +780,7 @@
   },
   {
    "logNo": "224512282359",
-   "title": "flutter - fruit03_update.dart",
+   "title": "동영상 flutter - fruit03_update.dart",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -796,7 +788,7 @@
   },
   {
    "logNo": "224512191191",
-   "title": "flutter - flutter02.dart",
+   "title": "동영상 flutter - flutter02.dart",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -804,7 +796,7 @@
   },
   {
    "logNo": "224512097333",
-   "title": "flutter - fruit01.dart",
+   "title": "동영상 flutter - fruit01.dart",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -1068,7 +1060,7 @@
   },
   {
    "logNo": "224507004514",
-   "title": "flutter - GestureDetector",
+   "title": "동영상 flutter - GestureDetector",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -1076,7 +1068,7 @@
   },
   {
    "logNo": "224506974860",
-   "title": "flutter drawer - color",
+   "title": "동영상 flutter drawer - color",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -1084,7 +1076,7 @@
   },
   {
    "logNo": "224506968702",
-   "title": "flutter - Stack",
+   "title": "동영상 flutter - Stack",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -1092,7 +1084,7 @@
   },
   {
    "logNo": "224506947120",
-   "title": "flutter - drawer",
+   "title": "동영상 flutter - drawer",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -1100,7 +1092,7 @@
   },
   {
    "logNo": "224506937130",
-   "title": "flutter - Counter",
+   "title": "동영상 flutter - Counter",
    "category": "Flutter",
    "categoryNo": "116",
    "path": "Blog > Flutter",
@@ -2132,7 +2124,7 @@
   },
   {
    "logNo": "224481792907",
-   "title": "[MATH]  가장 쉬운 1차원 수치미분 기초 코드 및 예시",
+   "title": "[MATH] 가장 쉬운 1차원 수치미분 기초 코드 및 예시",
    "category": "기타",
    "categoryNo": "131",
    "path": "Blog > 기타",
@@ -2156,7 +2148,7 @@
   },
   {
    "logNo": "224481764907",
-   "title": "[MATH]  NumPy 수치미분",
+   "title": "[MATH] NumPy 수치미분",
    "category": "Python",
    "categoryNo": "125",
    "path": "Blog > Python",
@@ -2172,7 +2164,7 @@
   },
   {
    "logNo": "224481739568",
-   "title": "[MATH]  연쇄법칙 - chain rule",
+   "title": "[MATH] 연쇄법칙 - chain rule",
    "category": "기타",
    "categoryNo": "131",
    "path": "Blog > 기타",
@@ -4748,7 +4740,7 @@
   },
   {
    "logNo": "224403500048",
-   "title": "[html,js] fetch 2026. 9. 7. 댓글수 0",
+   "title": "[html,js] fetch",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4756,7 +4748,7 @@
   },
   {
    "logNo": "224403490320",
-   "title": "[html,js,css] toggle text 2026. 9. 7. 댓글수 0",
+   "title": "[html,js,css] toggle text",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4764,7 +4756,7 @@
   },
   {
    "logNo": "224403476383",
-   "title": "[bootstrap5] image card 2026. 9. 7. 댓글수 0",
+   "title": "[bootstrap5] image card",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4772,7 +4764,7 @@
   },
   {
    "logNo": "224403430693",
-   "title": "[html,js,css] 할 일 목록 (check) 2026. 9. 7. 댓글수 0",
+   "title": "[html,js,css] 할 일 목록 (check)",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4780,7 +4772,7 @@
   },
   {
    "logNo": "224403426667",
-   "title": "[html, js, css] toggle button 2026. 9. 7. 댓글수 0",
+   "title": "[html, js, css] toggle button",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4788,7 +4780,7 @@
   },
   {
    "logNo": "224403387723",
-   "title": "[js] split(\"/\"); 2026. 9. 7. 댓글수 0",
+   "title": "[js] split(\"/\");",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4796,7 +4788,7 @@
   },
   {
    "logNo": "224403379491",
-   "title": "[html, js] 로또 번호 생성 2026. 9. 7. 댓글수 0",
+   "title": "[html, js] 로또 번호 생성",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4804,7 +4796,7 @@
   },
   {
    "logNo": "224403317464",
-   "title": "[html,js] time 2026. 9. 7. 댓글수 0",
+   "title": "[html,js] time",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4812,7 +4804,7 @@
   },
   {
    "logNo": "224403287158",
-   "title": "[html,js,css] checkbox 2026. 9. 7. 댓글수 0",
+   "title": "[html,js,css] checkbox",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4820,7 +4812,7 @@
   },
   {
    "logNo": "224403252781",
-   "title": "[node.js] getPrimes.js 2026. 9. 7. 댓글수 0",
+   "title": "[node.js] getPrimes.js",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4828,7 +4820,7 @@
   },
   {
    "logNo": "224403244508",
-   "title": "[node.js] setImmediateInterval 호출 즉시 1회 실행한 후, 동일한 간격으로 반복 2026. 9. 7. 댓글수 0",
+   "title": "[node.js] setImmediateInterval 호출 즉시 1회 실행한 후, 동일한 간격으로 반복",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4836,7 +4828,7 @@
   },
   {
    "logNo": "224403236340",
-   "title": "[html,js] midi 파일 로드 및 콘솔 출력 2026. 9. 7. 댓글수 0",
+   "title": "[html,js] midi 파일 로드 및 콘솔 출력",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4844,7 +4836,7 @@
   },
   {
    "logNo": "224403234487",
-   "title": "[node.js] 모든 대문자를 대응되는 소문자로 치환합니다. 2026. 9. 7. 댓글수 0",
+   "title": "[node.js] 모든 대문자를 대응되는 소문자로 치환합니다.",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4852,7 +4844,7 @@
   },
   {
    "logNo": "224403009609",
-   "title": "dev c++ Dev-C++ is a full-featured C and C++ Integrated Development Environme... 2026. 9. 6. 댓글수 0",
+   "title": "dev c++",
    "category": "기타",
    "categoryNo": "131",
    "path": "Blog > 기타",
@@ -4860,7 +4852,7 @@
   },
   {
    "logNo": "224401744623",
-   "title": "[AI] CLAUDE.md multica-ai/andrej-karpathy-skills: A single CLAUDE.md file to improve... 2026. 9. 5. 댓글수 0",
+   "title": "[AI] CLAUDE.md",
    "category": "AI",
    "categoryNo": "126",
    "path": "Blog > AI",
@@ -4868,7 +4860,7 @@
   },
   {
    "logNo": "224397212355",
-   "title": "[js] printf (console) 2026. 9. 1. 댓글수 0",
+   "title": "[js] printf (console)",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4876,7 +4868,7 @@
   },
   {
    "logNo": "224397133359",
-   "title": "[js] printf(format, ...args); (c... 2026. 9. 1. 댓글수 0",
+   "title": "[js] printf(format, ...args); (console)",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4884,7 +4876,7 @@
   },
   {
    "logNo": "224394254491",
-   "title": "[html] placeholder property 2026. 8. 29. 댓글수 0",
+   "title": "[html] placeholder property",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4892,7 +4884,7 @@
   },
   {
    "logNo": "224394002146",
-   "title": "[etc] MSVCP140_1.dll이(가) 없어 코드를 실행할... 발생 : ToppingPro 프로그램 설치하면서 발생 원인 : Microsoft Visual C++ Redistributab... 2026. 8. 29. 댓글수 0",
+   "title": "[etc] MSVCP140_1.dll이(가) 없어 코드를 실행할 수 없습니다.",
    "category": "기타",
    "categoryNo": "131",
    "path": "Blog > 기타",
@@ -4900,7 +4892,7 @@
   },
   {
    "logNo": "224393370293",
-   "title": "CSS position 속성에서 static, relative,... CSS의 position 속성은 요소가 문서 흐름 안에서 어떻게 자리 잡고 기준점을 어디에 두는지를 결정하며, 그중 가장 기... 2026. 8. 28. 댓글수 0",
+   "title": "CSS position 속성에서 static, relative, absolute, fixed",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4908,7 +4900,7 @@
   },
   {
    "logNo": "224391963933",
-   "title": "[etc] Bandlab (DAW) 클라우드 기반의 무료 온라인 디지털 오디오 워크스테이션(DAW) 및 소셜 음악 플랫폼 2026. 8. 27. 댓글수 0",
+   "title": "[etc] Bandlab (DAW) 클라우드 기반의 무료 온라인 디지털 오디오 워크스테이션(DAW) 및 소셜 음악 플랫폼",
    "category": "기타",
    "categoryNo": "131",
    "path": "Blog > 기타",
@@ -4916,7 +4908,7 @@
   },
   {
    "logNo": "224391649064",
-   "title": "[html] label 2026. 8. 27. 댓글수 0",
+   "title": "[html] label",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4924,7 +4916,7 @@
   },
   {
    "logNo": "224391635663",
-   "title": "[java] javac(java compiler), JVM [javac] 개발자가 작성한 자바 소스 코드(.java 파일)를 컴퓨터가 이해할 수 있는 기계어가 아니라, JVM이 이해할... 2026. 8. 27. 댓글수 0",
+   "title": "[java] javac(java compiler), JVM",
    "category": "Java",
    "categoryNo": "122",
    "path": "Blog > Java",
@@ -4932,7 +4924,7 @@
   },
   {
    "logNo": "224390932593",
-   "title": "[html,css] <link rel=\"stylesheet... 상대경로 절대경로 rel=\"stylesheet\" / 루트 . 현재 파일 <link rel&#... 2026. 8. 26. 댓글수 0",
+   "title": "[html,css] <link rel=\"stylesheet\" href=\"css/register.css\" />",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4940,7 +4932,7 @@
   },
   {
    "logNo": "224390457422",
-   "title": "[util] audio to midi / Basic Pitch:... Basic Pitch: An open source MIDI converter from Spotify - Demo 2026. 8. 26. 댓글수 0",
+   "title": "[util] audio to midi / Basic Pitch: An open source MIDI converter from Spotify - Demo",
    "category": "Util",
    "categoryNo": "129",
    "path": "Blog > Util",
@@ -4948,7 +4940,7 @@
   },
   {
    "logNo": "224390456054",
-   "title": "[html] form - button / submit form 태그 안에 있을 때 <input type=\"submit\" value=&qu... 2026. 8. 26. 댓글수 0",
+   "title": "[html] form - button / submit",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
@@ -4956,7 +4948,7 @@
   },
   {
    "logNo": "224389651481",
-   "title": "vscode mouse wheel zoom setting 2026. 8. 25. 댓글수 0",
+   "title": "vscode mouse wheel zoom setting",
    "category": "기타",
    "categoryNo": "131",
    "path": "Blog > 기타",
@@ -4964,7 +4956,7 @@
   },
   {
    "logNo": "224388377605",
-   "title": "[AI] Start Using Upstage AI | Test 2026. 8. 24. 댓글수 0",
+   "title": "[AI] Start Using Upstage AI | Test",
    "category": "AI",
    "categoryNo": "126",
    "path": "Blog > AI",
@@ -4972,7 +4964,7 @@
   },
   {
    "logNo": "224388360549",
-   "title": "[vst] Analog Lab Play - Key sounds ... Analog Lab Play - Key sounds for creatives | Arturia 2026. 8. 24. 댓글수 0",
+   "title": "[vst] Analog Lab Play - Key sounds for creatives | Arturia",
    "category": "음악",
    "categoryNo": "130",
    "path": "Blog > 음악",
@@ -4980,7 +4972,7 @@
   },
   {
    "logNo": "224388359760",
-   "title": "[.sf] sound font musical artifacts ... Musical Artifacts | Libre resources for music making 2026. 8. 24. 댓글수 0",
+   "title": "[.sf] sound font musical artifacts | libre resources for music making",
    "category": "음악",
    "categoryNo": "130",
    "path": "Blog > 음악",
@@ -4988,7 +4980,7 @@
   },
   {
    "logNo": "224388357426",
-   "title": "[vst] amplesound.net amplesound.net 2026. 8. 24. 댓글수 0",
+   "title": "[vst] amplesound.net amplesound.net",
    "category": "음악",
    "categoryNo": "130",
    "path": "Blog > 음악",
@@ -4996,7 +4988,7 @@
   },
   {
    "logNo": "224388355843",
-   "title": "[vst] surge xt Surge 2026. 8. 24. 댓글수 0",
+   "title": "[vst] surge xt Surge",
    "category": "음악",
    "categoryNo": "130",
    "path": "Blog > 음악",
@@ -5004,7 +4996,7 @@
   },
   {
    "logNo": "224388354401",
-   "title": "[java] qwerty piano test 2026. 8. 24. 댓글수 0",
+   "title": "[java] qwerty piano test",
    "category": "Java",
    "categoryNo": "122",
    "path": "Blog > Java",
@@ -5012,7 +5004,7 @@
   },
   {
    "logNo": "224388351548",
-   "title": "[etc] Innovative Musical Instrument... Innovative Musical Instruments & Audio Products | inMusic 2026. 8. 24. 댓글수 0",
+   "title": "[etc] Innovative Musical Instruments & Audio Products | inMusic",
    "category": "음악",
    "categoryNo": "130",
    "path": "Blog > 음악",
@@ -5020,7 +5012,7 @@
   },
   {
    "logNo": "224388345408",
-   "title": "[project][web] qwerty piano music s... qwerty piano music sheet view test 002 2026. 8. 24. 댓글수 0",
+   "title": "[project][web] qwerty piano music sheet view test 002",
    "category": "QwertyPiano",
    "categoryNo": "134",
    "path": "Project > QwertyPiano",
@@ -5028,7 +5020,7 @@
   },
   {
    "logNo": "224388344283",
-   "title": "[project][ableton live] qwerty pian... ableton live 12 + qwerty piano viewer 2026. 8. 24. 댓글수 0",
+   "title": "[project][ableton live] qwerty piano viewer",
    "category": "QwertyPiano",
    "categoryNo": "134",
    "path": "Project > QwertyPiano",
@@ -5036,7 +5028,7 @@
   },
   {
    "logNo": "224388342118",
-   "title": "[util] 산돌구름 폰트 산돌구름 다운로드하고 무료체험하기 | 산돌구름 2026. 8. 24. 댓글수 0",
+   "title": "[util] 산돌구름 폰트 산돌구름 다운로드하고 무료체험하기 | 산돌구름",
    "category": "Util",
    "categoryNo": "129",
    "path": "Blog > Util",
@@ -5044,7 +5036,7 @@
   },
   {
    "logNo": "224388339887",
-   "title": "[util] loopMIDI loopMIDI | Tobias Erichsen 2026. 8. 24. 댓글수 0",
+   "title": "[util] loopMIDI loopMIDI | Tobias Erichsen",
    "category": "Util",
    "categoryNo": "129",
    "path": "Blog > Util",
@@ -5052,7 +5044,7 @@
   },
   {
    "logNo": "224388324721",
-   "title": "[util] 반디캠 컴퓨터 화면 녹화 프로그램, 게임 동영상 녹화 프로그램 - 반디캠 2026. 8. 24. 댓글수 0",
+   "title": "[util] 반디캠 컴퓨터 화면 녹화 프로그램, 게임 동영상 녹화 프로그램 - 반디캠",
    "category": "Util",
    "categoryNo": "129",
    "path": "Blog > Util",
@@ -5060,7 +5052,7 @@
   },
   {
    "logNo": "224387685437",
-   "title": "[AI] 에코 챔버 자신의 생각과 비슷한 의견만 반복적으로 접하면서 기존의 편견이나 확신이 더욱 강해지는 현상 2026. 8. 23. 댓글수 0",
+   "title": "[AI] 에코 챔버 자신의 생각과 비슷한 의견만 반복적으로 접하면서 기존의 편견이나 확신이 더욱 강해지는 현상",
    "category": "AI",
    "categoryNo": "126",
    "path": "Blog > AI",
@@ -5068,7 +5060,7 @@
   },
   {
    "logNo": "224387345230",
-   "title": "[python] 3.10.10 Python Release Python 3.10.10 | Python.org 2026. 8. 23. 댓글수 0",
+   "title": "[python] 3.10.10 Python Release Python 3.10.10 | Python.org",
    "category": "Python",
    "categoryNo": "125",
    "path": "Blog > Python",
@@ -5076,7 +5068,7 @@
   },
   {
    "logNo": "224387344847",
-   "title": "[python] autopep8 Visual Studio Code용 Formatter 확장 프로그램 using autopep8 autopep8 - Visua... 2026. 8. 23. 댓글수 0",
+   "title": "[python] autopep8",
    "category": "Python",
    "categoryNo": "125",
    "path": "Blog > Python",
@@ -5084,7 +5076,7 @@
   },
   {
    "logNo": "224387339783",
-   "title": "[AI] Upstage Solar API [ 솔라(Solar) API 란? 업스테이지에서 개발한 차세대 대규모 언어 모델 | 프롬프트해커 대니 ] - Solar AP... 2026. 8. 23. 댓글수 0",
+   "title": "[AI] Upstage Solar API",
    "category": "AI",
    "categoryNo": "126",
    "path": "Blog > AI",
@@ -5092,7 +5084,7 @@
   },
   {
    "logNo": "224386077823",
-   "title": "[AI] LLM ( Large Language Model ) 대규모 언어 모델 또는 거대 언어 모델은 수많은 파라미터를 보유한 인공 신경망으로 구성되는 언어 모델이다. 자기 지도 학습이... 2026. 8. 21. 댓글수 0",
+   "title": "[AI] LLM ( Large Language Model )",
    "category": "AI",
    "categoryNo": "126",
    "path": "Blog > AI",
@@ -5100,7 +5092,7 @@
   },
   {
    "logNo": "224385513930",
-   "title": "[java] microsoft openjdk.25+eclipse... 2026. 8. 21. 댓글수 0",
+   "title": "[java] microsoft openjdk.25+eclipse setup",
    "category": "Java",
    "categoryNo": "122",
    "path": "Blog > Java",
@@ -5108,7 +5100,7 @@
   },
   {
    "logNo": "224385503936",
-   "title": "[bms] library https://horieyuuka.github.io/ 2026. 8. 21. 댓글수 0",
+   "title": "[bms] library https://horieyuuka.github.io/",
    "category": "음악",
    "categoryNo": "130",
    "path": "Blog > 음악",
@@ -5116,7 +5108,7 @@
   },
   {
    "logNo": "224385486465",
-   "title": "[etc] krita - digital painting Krita | Digital Painting. Creative Freedom. 2026. 8. 21. 댓글수 0",
+   "title": "[etc] krita - digital painting Krita | Digital Painting. Creative Freedom.",
    "category": "기타",
    "categoryNo": "131",
    "path": "Blog > 기타",
@@ -5124,7 +5116,7 @@
   },
   {
    "logNo": "224385485691",
-   "title": "[etc] wacom drivers drivers 2026. 8. 21. 댓글수 0",
+   "title": "[etc] wacom drivers drivers",
    "category": "기타",
    "categoryNo": "131",
    "path": "Blog > 기타",
@@ -5132,7 +5124,7 @@
   },
   {
    "logNo": "224385483415",
-   "title": "[java] winget install (OpenJDK.25) 2026. 8. 21. 댓글수 0",
+   "title": "[java] winget install (OpenJDK.25)",
    "category": "Java",
    "categoryNo": "122",
    "path": "Blog > Java",
@@ -5140,7 +5132,7 @@
   },
   {
    "logNo": "224385470152",
-   "title": "[etc] screen to gif ScreenToGif - Windows에서 무료 다운로드 및 설치 | Microsoft Store 2026. 8. 21. 댓글수 0",
+   "title": "[etc] screen to gif ScreenToGif - Windows에서 무료 다운로드 및 설치 | Microsoft Store",
    "category": "기타",
    "categoryNo": "131",
    "path": "Blog > 기타",
@@ -5148,7 +5140,7 @@
   },
   {
    "logNo": "224385465232",
-   "title": "[etc] vp sheets - qwerty piano VP Sheets - Main Repository 2026. 8. 21. 댓글수 0",
+   "title": "[etc] vp sheets - qwerty piano VP Sheets - Main Repository",
    "category": "QwertyPiano",
    "categoryNo": "134",
    "path": "Project > QwertyPiano",
@@ -5156,7 +5148,7 @@
   },
   {
    "logNo": "224384345750",
-   "title": "[etc] 공공데이터 포털 공공데이터포털 2026. 8. 20. 댓글수 0",
+   "title": "[etc] 공공데이터 포털 공공데이터포털",
    "category": "기타",
    "categoryNo": "131",
    "path": "Blog > 기타",
@@ -5164,7 +5156,7 @@
   },
   {
    "logNo": "224384345346",
-   "title": "[etc] 대학공개강의 - KOCW 대학공개강의 - KOCW 2026. 8. 20. 댓글수 0",
+   "title": "[etc] 대학공개강의 - KOCW 대학공개강의 - KOCW",
    "category": "기타",
    "categoryNo": "131",
    "path": "Blog > 기타",
@@ -5172,7 +5164,7 @@
   },
   {
    "logNo": "224381947585",
-   "title": "[java] echo server - client connect - ServerSocket - Port - socket.close; - TCP FIN 패킷 - TCP 제어 플래그 기본 구조... 2026. 8. 18. 댓글수 0",
+   "title": "[java] echo server - client connect",
    "category": "Java",
    "categoryNo": "122",
    "path": "Blog > Java",
@@ -5180,7 +5172,7 @@
   },
   {
    "logNo": "224379439753",
-   "title": "[react.js] eject react eject는 Create React App(CRA) 프로젝트에서 숨겨져 있던 Webpack, Babel, ESLi... 2026. 8. 15. 댓글수 0",
+   "title": "[react.js] eject",
    "category": "Web",
    "categoryNo": "128",
    "path": "Blog > Web",
