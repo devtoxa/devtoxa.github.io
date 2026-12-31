@@ -179,40 +179,304 @@
  ],
  "posts": [
   {
+   "logNo": "224537991377",
+   "title": "ubmsc3 test",
+   "category": "ubmsc3",
+   "date": "2026-12-31"
+  },
+  {
+   "logNo": "224537690289",
+   "title": "web bms editor test (fail)",
+   "category": "Web BMS Editor",
+   "date": "2026-12-31"
+  },
+  {
    "logNo": "224535777409",
    "title": "AI 게임에 그래픽 용어 12개 넣은 결과",
    "category": "AI",
-   "date": null
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535686257",
+   "title": "np.nditer(x, op_flags=['readwrite'])",
+   "category": "Python",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535680199",
+   "title": "np.nditer(a, flags=['multi_index'])",
+   "category": "Python",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535677849",
+   "title": "np.nditer",
+   "category": "Python",
+   "date": "2026-12-29"
   },
   {
    "logNo": "224535674525",
    "title": "퍼셉트론으로 논리 게이트(AND, OR, NAND, XOR)를 구현한 예제",
    "category": "AI",
-   "date": null
+   "date": "2026-12-29"
   },
   {
    "logNo": "224535660747",
    "title": "CNN & RNN",
    "category": "AI",
-   "date": null
+   "date": "2026-12-29"
   },
   {
    "logNo": "224535651594",
    "title": "인공신경망(ANN)",
    "category": "AI",
-   "date": null
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535618558",
+   "title": "Python 예제모음 2",
+   "category": "Python",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535616265",
+   "title": "Python 예제모음 1",
+   "category": "Python",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535607477",
+   "title": "JSP & Servlet",
+   "category": "JSP",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535496995",
+   "title": "java jdbc PrepareStatement %",
+   "category": "Java",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535495983",
+   "title": "Java 멀티스레드와 Synchronized(동기화) 기초 예제",
+   "category": "Java",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535490076",
+   "title": "Java 예제_ phone.txt 파일 읽기·검색·저장 프로그램 구현하기",
+   "category": "Java",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535432629",
+   "title": "neon",
+   "category": "Neon",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535428453",
+   "title": "web_bms_editor",
+   "category": "BMS",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535427208",
+   "title": "drop_radar",
+   "category": "DropRadar",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535416717",
+   "title": "악기 분리 테스트",
+   "category": "음악",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535412570",
+   "title": "시큐어 코딩 SQL Injection 정리",
+   "category": "Secure",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535400993",
+   "title": "SF2 사운드폰트 링크 모음",
+   "category": "음악",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535393603",
+   "title": "uBMSC3 MIDI + WAV / SoundFont 가져오기 기능",
+   "category": "ubmsc3",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535392094",
+   "title": "uBMSC_Pattern 에디터 개선 작업 정리",
+   "category": "ubmsc3",
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224535382528",
+   "title": "Ableton Live 내장 Grand Piano → SoundFont 2 변환",
+   "category": "음악",
+   "date": "2026-12-29"
   },
   {
    "logNo": "224535048424",
    "title": "트랜스포머(인공신경망)",
    "category": "AI",
-   "date": null
+   "date": "2026-12-29"
+  },
+  {
+   "logNo": "224532674263",
+   "title": "듀로(Duro) 서스테인 페달(주로 DSP-3 모델)도 M-Audio Keystation 49와 호환?",
+   "category": "음악",
+   "date": "2026-12-27"
+  },
+  {
+   "logNo": "224532672846",
+   "title": "자바(Java)로 만드는 커스텀 PC 키보드 MIDI 컨트롤러 (단축키 기능 추가)",
+   "category": "Java",
+   "date": "2026-12-27"
+  },
+  {
+   "logNo": "224532669633",
+   "title": "Python MIDI to osu!mania 비트맵 변환",
+   "category": "Python",
+   "date": "2026-12-27"
+  },
+  {
+   "logNo": "224532667034",
+   "title": "C# hello world",
+   "category": "CSHARP",
+   "date": "2026-12-27"
+  },
+  {
+   "logNo": "224532664864",
+   "title": "C++ hello world",
+   "category": "C++",
+   "date": "2026-12-27"
+  },
+  {
+   "logNo": "224532661854",
+   "title": "C++ Visual Code 환경 설정하기",
+   "category": "C++",
+   "date": "2026-12-27"
+  },
+  {
+   "logNo": "224531498847",
+   "title": "hello, world! (cpp)",
+   "category": "기타",
+   "date": "2026-12-26"
+  },
+  {
+   "logNo": "224531424962",
+   "title": "Web Audio API로 직접 만드는 로컬 SFZ 파서, MIDI 플레이어",
+   "category": "Python",
+   "date": "2026-12-26"
+  },
+  {
+   "logNo": "224531420723",
+   "title": "자동 샘플링 파이썬 스크립트: MIDI 생성 및 오디오 분할/증폭",
+   "category": "Python",
+   "date": "2026-12-26"
+  },
+  {
+   "logNo": "224531418234",
+   "title": "파이썬으로 오디오 샘플 슬라이스 및 SFZ 파일 생성하기",
+   "category": "Python",
+   "date": "2026-12-26"
+  },
+  {
+   "logNo": "224531414143",
+   "title": "VST → SFZ",
+   "category": "Python",
+   "date": "2026-12-26"
+  },
+  {
+   "logNo": "224531408563",
+   "title": "input search component - html, js, css",
+   "category": "Web",
+   "date": "2026-12-26"
   },
   {
    "logNo": "224531405792",
    "title": "AI로 웹 게임 프로토타입을 Unity C#으로",
    "category": "AI",
-   "date": null
+   "date": "2026-12-26"
+  },
+  {
+   "logNo": "224531401628",
+   "title": "Adobe Creative Cloud 설치 중 흰 화면(빈 화면) 멈춤 현상 해결 방법",
+   "category": "Util",
+   "date": "2026-12-26"
+  },
+  {
+   "logNo": "224531399944",
+   "title": "PyQt5와 Blogger API를 활용한 HTML 자동 포스팅 프로그램 만들기",
+   "category": "Python",
+   "date": "2026-12-26"
+  },
+  {
+   "logNo": "224531397352",
+   "title": "파이썬 코드를 EXE 실행 파일로 만드는 방법",
+   "category": "Python",
+   "date": "2026-12-26"
+  },
+  {
+   "logNo": "224531387142",
+   "title": "파이썬으로 MP4를 움직이는 SVG로 만들기(OpenCV + vtracer)",
+   "category": "Python",
+   "date": "2026-12-26"
+  },
+  {
+   "logNo": "224526212898",
+   "title": "Docker",
+   "category": "Util",
+   "date": "2026-12-22"
+  },
+  {
+   "logNo": "224525499834",
+   "title": "Reminiscence - Talesweaver ( Qwerty/Virtual Piano 악보 )",
+   "category": "QwertyPiano",
+   "date": "2026-12-21"
+  },
+  {
+   "logNo": "224522827905",
+   "title": "Spring Boot NoResourceFoundException 루트 경로 해결 방법 정리",
+   "category": "Spring",
+   "date": "2026-12-19"
+  },
+  {
+   "logNo": "224522764415",
+   "title": "Failed to bind properties under 'spring.security.user'",
+   "category": "Spring",
+   "date": "2026-12-19"
+  },
+  {
+   "logNo": "224519157222",
+   "title": "RSS 피드 만들기 - Counter",
+   "category": "기타",
+   "date": "2026-12-16"
+  },
+  {
+   "logNo": "224519089723",
+   "title": "qwerty piano",
+   "category": "QwertyPiano",
+   "date": "2026-12-16"
+  },
+  {
+   "logNo": "224519064279",
+   "title": "neon project",
+   "category": "Neon",
+   "date": "2026-12-16"
+  },
+  {
+   "logNo": "224518974091",
+   "title": "security board",
+   "category": "Board",
+   "date": "2026-12-16"
   },
   {
    "logNo": "224517432133",
@@ -245,15 +509,147 @@
    "date": null
   },
   {
+   "logNo": "224515993982",
+   "title": "[2026 마이 블로그 리포트] 데이터로 엮어보는 내 블로그 책",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224515695193",
+   "title": "flutter - spring",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224515608779",
+   "title": "flutter - Main.dart",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224515471473",
+   "title": "flutter - GestureDetector를 사용하는 이유",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224515392006",
+   "title": "flutter - photo list (dio)",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224515375514",
+   "title": "flutter - photo list",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224515327525",
+   "title": "VSCODE  Ctrl+S만 누르면 망가지는 Flutter 위젯 들여쓰기 멈추는 법",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224515306861",
+   "title": "flutter - todo test",
+   "category": "Flutter",
+   "date": null
+  },
+  {
    "logNo": "224514573241",
    "title": "AI, PYTHON 문맥 기반 다음 단어 추천 (ollama, qwen2.5:7b)",
    "category": "AI",
    "date": null
   },
   {
+   "logNo": "224514455450",
+   "title": "윈도우11 화면 캡쳐 -> 영상/GIF",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224514435215",
+   "title": "ffmpeg을 활용해 창만 따로 캡쳐 가능함?",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224514421872",
+   "title": "helloworld - blink text (delay)",
+   "category": "Design",
+   "date": null
+  },
+  {
+   "logNo": "224514387014",
+   "title": "Canvas, Hello, world ! - HTML, JS, CSS",
+   "category": "Design",
+   "date": null
+  },
+  {
    "logNo": "224513567289",
    "title": "네이버 블로그 카테고리 재분류 작업",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224513516497",
+   "title": "[test] JSON 기반 커스텀 언어 초간단 컴파일러 흉내내기",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224513456734",
+   "title": "AI 간단한 모션 그래픽 텍스트 애니메이션  영상 만들기",
+   "category": "Design",
+   "date": null
+  },
+  {
+   "logNo": "224513439997",
+   "title": "윈도우 11 12월 업데이트 KB5143579 KB5137299 내용과 출처 정리",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224513427962",
+   "title": "Adobe 삭제 안될 때 Creative Cloud Cleaner Tool 해결 정리 (PC)",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224512546166",
+   "title": "flutter - Todo03.dart",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224512481013",
+   "title": "flutter - Todo02.dart",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224512412274",
+   "title": "flutter - Todo01.dart",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224512282359",
+   "title": "flutter - fruit03_update.dart",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224512191191",
+   "title": "flutter - flutter02.dart",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224512097333",
+   "title": "flutter - fruit01.dart",
+   "category": "Flutter",
    "date": null
   },
   {
@@ -287,15 +683,45 @@
    "date": null
   },
   {
+   "logNo": "224511016526",
+   "title": "키워드·의미 분석 검색의 부정어 오류, 어떻게 해결해야 할까?",
+   "category": "기타",
+   "date": null
+  },
+  {
    "logNo": "224511011007",
    "title": "치지직 전용 AI 챗봇  - 채팅 관리부터 자리비움 대리 응대와 OBS 연출까지",
    "category": "AI",
    "date": null
   },
   {
+   "logNo": "224511007399",
+   "title": "실시간 OBS 음성 자막 및 비속어 필터링 설정 방법",
+   "category": "기타",
+   "date": null
+  },
+  {
    "logNo": "224511004673",
    "title": "Event-Driven Screen Narrator: A Context-Aware AI Assistant for Real-Time Visual Guidance",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224511004011",
+   "title": "Cut the Fluff: How Dynamic Unit Slicing Transforms Multimodal Video Summaries",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224510993904",
+   "title": "[Idea Sketch] Direct Publishing from Word & Hangul to Naver Blog Without Formatting Loss",
+   "category": "Idea",
+   "date": null
+  },
+  {
+   "logNo": "224510984191",
+   "title": "FrameChronicle: Automated Video-to-Text Chunking and Visual Analysis Pipeline",
+   "category": "기타",
    "date": null
   },
   {
@@ -311,9 +737,51 @@
    "date": null
   },
   {
+   "logNo": "224510913033",
+   "title": "LyricLens: Find Songs by Meaning, Not Just Words",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224510908605",
+   "title": "Snap-to-Code: Turning Static Screenshots into Editable Snippets in One Click",
+   "category": "기타",
+   "date": null
+  },
+  {
    "logNo": "224510906594",
    "title": "Feature Idea: AI Lyric Autocomplete (IDE-Style)",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224509505531",
+   "title": "사서 두 명 - 키워드, 의미 검색",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224509473032",
+   "title": "Python Pandas DataFrame으로 문장별 단어 등장 횟수 정리하기",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224508543619",
+   "title": "파이썬 유클리드 거리, 코사인 유사도",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224508364505",
+   "title": "SecurityBoard",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224508172111",
+   "title": "파이썬 - 시퀀스 매칭",
+   "category": "Python",
    "date": null
   },
   {
@@ -353,9 +821,99 @@
    "date": null
   },
   {
+   "logNo": "224508148113",
+   "title": "용어정리 - 패턴, 규칙, 알고리즘, 지도학습, 비지도학습",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224508145388",
+   "title": "분석",
+   "category": "기타",
+   "date": null
+  },
+  {
    "logNo": "224507157487",
    "title": "딥시크 모델 V4.1 플래시/프로",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224507079879",
+   "title": "flutter - ListView",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224507004514",
+   "title": "flutter - GestureDetector",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224506974860",
+   "title": "flutter drawer - color",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224506968702",
+   "title": "flutter - Stack",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224506947120",
+   "title": "flutter - drawer",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224506937130",
+   "title": "flutter - Counter",
+   "category": "Flutter",
+   "date": null
+  },
+  {
+   "logNo": "224504994721",
+   "title": "Security Board - init (Next.js,Spring)",
+   "category": "board",
+   "date": null
+  },
+  {
+   "logNo": "224504139427",
+   "title": "shadcn/ui",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224503928585",
+   "title": "Next.js 16 · Clerk · Supabase — 게시판",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224502925867",
+   "title": "Next.js 16 + Clerk + Supabase 블로그 만들기 — RLS 권한 설정 기록",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224502514566",
+   "title": "React JWT 인증 흐름 정리 (Spring Boot 연동)",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224502404679",
+   "title": "react.js, typescript에서 useState<string | null>(null)",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224502392474",
+   "title": "MySQLPublic Key Retrieval is not allowed 오류 해결 방법 JDBC·Spring",
+   "category": "Spring",
    "date": null
   },
   {
@@ -377,6 +935,12 @@
    "date": null
   },
   {
+   "logNo": "224501169612",
+   "title": "파이썬 음악 장르 BPM 분석 방법 정리",
+   "category": "Python",
+   "date": null
+  },
+  {
    "logNo": "224501155690",
    "title": "ChatGPT 대화 로그 모음",
    "category": "AI",
@@ -395,6 +959,42 @@
    "date": null
   },
   {
+   "logNo": "224501046450",
+   "title": "파워셸로 블로그 카드 이미지 만들기 정리",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224500988445",
+   "title": "키워드 - 검색량, 포화도에 대해 정리",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224500969319",
+   "title": "NAEO 친구 초대 이벤트",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224500959081",
+   "title": "OpenCode로 블로그 작성하기",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224500939598",
+   "title": "윈도우11 파일 확장자 표시 방법 정리",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224500894306",
+   "title": "OpenCode로 네이버 블로그 쓰는 방법 정리",
+   "category": "Util",
+   "date": null
+  },
+  {
    "logNo": "224500867569",
    "title": "Ollama 테스트 실행  네이버 클라우드 vCPU 2, RAM 4GB 인스턴스 테스트",
    "category": "AI",
@@ -407,9 +1007,51 @@
    "date": null
   },
   {
+   "logNo": "224499660444",
+   "title": "Product Concept: Unified Composition & Rhythm Pattern Studio",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224499614848",
+   "title": "사운데이션처럼 같이 찍는 리듬게임 채보 에디터, 가능할까?",
+   "category": "기타",
+   "date": null
+  },
+  {
    "logNo": "224499586023",
    "title": "챗봇 만들기 계획 작성",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224499565307",
+   "title": "Streamlit Free Deployment Options vs. Paid Plans: Key Differences",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224499524857",
+   "title": "파이썬 Streamlit 기초 예제",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224499475629",
+   "title": "파이썬 predict_proba 코드 예시 및 결과",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224499440492",
+   "title": "한컴독스",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224499436527",
+   "title": "한컴오피스 설치가 원활하게 진행되지 않을 때",
+   "category": "Util",
    "date": null
   },
   {
@@ -431,15 +1073,147 @@
    "date": null
   },
   {
+   "logNo": "224498428465",
+   "title": "next.js & springboot 장점, 단점, 주의사항",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224498417582",
+   "title": "[java] record",
+   "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224498177362",
+   "title": "[RSS] 뉴스·주식 RSS 수집부터 중요 알람 필터링, 워드클라우드 시각화까지 한 번에 잇는 파이프라인",
+   "category": "기타",
+   "date": null
+  },
+  {
    "logNo": "224498151945",
    "title": "[LAB] AI Mode Toggle with Diff-Based Screen Analysis and Translucent PIP Overlay",
    "category": "AI",
    "date": null
   },
   {
+   "logNo": "224498146801",
+   "title": "[LAB] 화면 인식 작업 기록기",
+   "category": "기타",
+   "date": null
+  },
+  {
    "logNo": "224498142667",
    "title": "[LAB] Offline Ollama Screen AI. Air-Gapped PC Vision Bot. Local Screen Action Agent.",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224498138474",
+   "title": "[etc] Physical Macros Explained: Hardware Automation, Signal Converters, and Detection Limits",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224498133846",
+   "title": "[etc] 피지컬 매크로",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224498131341",
+   "title": "[COMPILER] 바이브 코딩과 컴파일러",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224498129052",
+   "title": "[SUNO] Bridge",
+   "category": "음악",
+   "date": null
+  },
+  {
+   "logNo": "224498126269",
+   "title": "[LAB] 실습 자료 놓치지 않기! 원격 강사 폴더 감시 및 자동 복사 방법",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224498121040",
+   "title": "[.sf] 사운드 폰트 레이어화",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224498118315",
+   "title": "[LAB] Listening to Chords Without MIDI: How Mic Pitch Detection Actually Works",
+   "category": "음악",
+   "date": null
+  },
+  {
+   "logNo": "224498103723",
+   "title": "[jsx] if-else 대신 ||",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224498098378",
+   "title": "[jsx] value?.error &&",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224498084635",
+   "title": "[react.js] useActionState",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224498077506",
+   "title": "[TAILWIND] p-2 (padding)",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224498073955",
+   "title": "[TAILWIND] mt-20",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224498068962",
+   "title": "[TAILWIND] transition-colors",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224498061396",
+   "title": "[TAILWIND] mx-auto",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224498058733",
+   "title": "[TAILWIND] max-w-sm",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224497069319",
+   "title": "[etc] Supabase",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224496938326",
+   "title": "[LAB] Recording the Feel on a Noteless Track: Real-Time Rhythm Game Pattern Creation Guide",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224496932219",
+   "title": "[LAB] 커스텀 패턴 생성·공유",
+   "category": "기타",
    "date": null
   },
   {
@@ -452,6 +1226,12 @@
    "logNo": "224495996363",
    "title": "[prompt][AI] 수요예측모델",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224495991542",
+   "title": "[JPA] diagram >> jpa lombok convert",
+   "category": "Spring",
    "date": null
   },
   {
@@ -515,9 +1295,21 @@
    "date": null
   },
   {
+   "logNo": "224495877201",
+   "title": "[AI][PYTHON] 로지스틱 회귀 <예측>",
+   "category": "Python",
+   "date": null
+  },
+  {
    "logNo": "224495817190",
    "title": "[AI] 로지스틱 회귀",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224494728194",
+   "title": "[next.js] todos",
+   "category": "Web",
    "date": null
   },
   {
@@ -563,9 +1355,21 @@
    "date": null
   },
   {
+   "logNo": "224493327122",
+   "title": "[AGENTS.md] java-qwertypiano",
+   "category": "Java",
+   "date": null
+  },
+  {
    "logNo": "224493320150",
    "title": "[AGENTS.md] 멜로디 코드 추천",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224493313054",
+   "title": "[AGENTS.md] 쿼티 피아노 악보 변환",
+   "category": "qwertypiano",
    "date": null
   },
   {
@@ -599,9 +1403,39 @@
    "date": null
   },
   {
+   "logNo": "224492978986",
+   "title": "[AGENTS.md] freetempo 2",
+   "category": "freetempo",
+   "date": null
+  },
+  {
+   "logNo": "224492976520",
+   "title": "[templates] sequence diagram",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224492957316",
+   "title": "[templates] useCase diagram",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224490168039",
+   "title": "[.md] Test Results for OpenCode Used in the music-lab Project",
+   "category": "Idea",
+   "date": null
+  },
+  {
    "logNo": "224490068048",
    "title": "[.md] README.md와 AGENTS.md 사용 목적 차이",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224490045812",
+   "title": "[opencode] npm : 이 시스템에서 스크립트를 실행할 수 없으므로 C:\\Program Files\\nodejs\\npm.ps1 파일을 로드할 수 없습니다.",
+   "category": "Web",
    "date": null
   },
   {
@@ -647,6 +1481,66 @@
    "date": null
   },
   {
+   "logNo": "224487987803",
+   "title": "[LINK] QWERTY Sheets & Virtual Piano Sheets - PianoGlow",
+   "category": "qwertypiano",
+   "date": null
+  },
+  {
+   "logNo": "224486965332",
+   "title": "[project][freetempo] 20261122PM0115",
+   "category": "freetempo",
+   "date": null
+  },
+  {
+   "logNo": "224483512437",
+   "title": "[FONT] 산돌구름 - 폰트 플랫폼",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224483485814",
+   "title": "[project][test] screenshot to text",
+   "category": "Idea",
+   "date": null
+  },
+  {
+   "logNo": "224483473419",
+   "title": "[opencode] Database is not empty and has no session table at <anonymous>",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224483458982",
+   "title": "[powershell] OpenCode가 PowerShell에서 안 될 때",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224483227212",
+   "title": "[React.js] React.memo",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224483215408",
+   "title": "[react.js][spring] T2026-11-19",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224483145866",
+   "title": "폰트 렌더링으로 학습 데이터를 만든 뒤 스크린샷 텍스트를 인식",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224483140054",
+   "title": "Consolas 폰트 전용 스크린샷 텍스트 인식(OCR) 프로그램",
+   "category": "기타",
+   "date": null
+  },
+  {
    "logNo": "224482254397",
    "title": "[AI] PyTorch 다중 선형 회귀(Multivariable Linear Regression) 학습 모델",
    "category": "AI",
@@ -662,6 +1556,24 @@
    "logNo": "224482185165",
    "title": "[AI] Scikit-Learn LinearRegression을 활용한 월별 화물 운송 지수 예측",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224482169748",
+   "title": "[JAVA] 고위험 보안 이슈인 자바4셸(Java4Shell, CVE-2026-114938)",
+   "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224482162317",
+   "title": "[AI] Python Scikit-Learn LinearRegression",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224482152001",
+   "title": "[python] .reshape(-1)",
+   "category": "Python",
    "date": null
   },
   {
@@ -719,6 +1631,60 @@
    "date": null
   },
   {
+   "logNo": "224481818738",
+   "title": "[MATH] 수치 미분 및 중앙차분법 구현",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224481811028",
+   "title": "[MATH] 중앙차분법(Central Difference Method) 사용 이유",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224481792907",
+   "title": "[MATH]  가장 쉬운 1차원 수치미분 기초 코드 및 예시",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224481787326",
+   "title": "[MATH]  파이썬 다변수 수치미분 코드 분석",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224481775660",
+   "title": "[python] np.zeros_like(x)",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224481764907",
+   "title": "[MATH]  NumPy 수치미분",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224481752892",
+   "title": "[MATH]  수치미분 1차 버전 numerical derivative",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224481739568",
+   "title": "[MATH]  연쇄법칙 - chain rule",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224481732650",
+   "title": "[MATH] 편미분 - partical derivative",
+   "category": "기타",
+   "date": null
+  },
+  {
    "logNo": "224481709080",
    "title": "[AI]선형회귀분석 (Linner Regression)",
    "category": "AI",
@@ -743,15 +1709,93 @@
    "date": null
   },
   {
+   "logNo": "224481631320",
+   "title": "[python] agg, group by",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224480453671",
+   "title": "[qwerty piano] Loop Midi / util",
+   "category": "qwertypiano",
+   "date": null
+  },
+  {
+   "logNo": "224479194206",
+   "title": "[PowerShell] 에서 pip install 할 때 설치 과정 로그가 안 보일 때",
+   "category": "Util",
+   "date": null
+  },
+  {
    "logNo": "224479125015",
    "title": "[AI][LINK] 이븐 리얼리티스 G2 스마트 글래스",
    "category": "AI",
    "date": null
   },
   {
+   "logNo": "224479116888",
+   "title": "[EVENT][LINK] 라이온즈 우승 기념 삼성전자 대축제",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224479107496",
+   "title": "[Youtube] Before spring ends, visualized using falling note.",
+   "category": "Spring",
+   "date": null
+  },
+  {
    "logNo": "224479057059",
    "title": "[prompt] test - prototype",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224479042833",
+   "title": "[PLAN] 웹 스크래핑을 활용한 실시간 동적 RSS XML 피드 생성 서버",
+   "category": "Idea",
+   "date": null
+  },
+  {
+   "logNo": "224478739867",
+   "title": "[react.js] js, jsx 파일로 분리 ?",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224477717976",
+   "title": "[react.js] vite github deploy",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224477702752",
+   "title": "[react.js] 라이브러리 찾다가... 😅",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224475880368",
+   "title": "[react.js] Zustand",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224475861336",
+   "title": "[react.js] Context",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224475406997",
+   "title": "[react] useReducer  사용하는 주된 이유",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224474372777",
+   "title": "[spring] CORS Configuration Explanation",
+   "category": "Spring",
    "date": null
   },
   {
@@ -779,9 +1823,171 @@
    "date": null
   },
   {
+   "logNo": "224474067768",
+   "title": "[etc] Google Colaboratory(Colab)를 사용하는 가장 핵심적인 이유",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224474064432",
+   "title": "[etc] 프로그래밍에서 스켈레톤",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224474062540",
+   "title": "[python] numPy np.polyfit",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224474058917",
+   "title": "[python] 심슨의 역설",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224474055132",
+   "title": "[python] fastAPI",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224474021178",
+   "title": "[etc] 리드타임(Lead Time)",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224472661146",
+   "title": "[python] Pandas에서 DataFrame의 컬럼 이름을 변경",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224471850792",
+   "title": "[python] pandas : quantile()",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224471831550",
+   "title": "[python] pandas groupby",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224471745967",
+   "title": "[python] 결측제외, 양쪽 끝 5%씩 잘라낸 평균,  최빈값 여러개 일때 대표값 선택",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224471635874",
+   "title": "[python] loc[ ], agg( ), fillna()",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224471617513",
+   "title": "[python] isna()",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224470291271",
+   "title": "[react.js][link] useState 대신 useRef를 사용해야 하는 경우",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224470093528",
+   "title": "[react.js] vite 프록시 설정",
+   "category": "Web",
+   "date": null
+  },
+  {
    "logNo": "224469338993",
    "title": "[prompt] 각 링크로 방문해서 방문한 전체페이지를 이미지파일로 만들고 그 결과 이미지 파일을 모두 압축해서 하나의 파일로 줘",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224469305052",
+   "title": "[design] KR_google_fonts_woff2",
+   "category": "Design",
+   "date": null
+  },
+  {
+   "logNo": "224469231326",
+   "title": "[java] JDBC PreparedStatements 사용 시 LIKE 문 오류 해결법",
+   "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224469229190",
+   "title": "[java] 공유 자원에 대한 동시 접근 제어 및 Thread 동기화 원리 이해하기",
+   "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224469226764",
+   "title": "[java] 예제: phone.txt 파일 읽기·검색·저장 프로그램 구현하기",
+   "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224469224574",
+   "title": "[python] 객체지향 프로그래밍(OOP): 클래스 설계 및 변경 메서드 실습",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224469222788",
+   "title": "[python] pandas series와 DataFrame 생성, 인덱싱, NumPy 배열 생성 및 T(전치) 연산 다루기",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224469217504",
+   "title": "[python] pandas 엑셀 및 csv 파일 불러오기, 저장 및 데이터 프레임 기본 탐색 (head, info)",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224469209386",
+   "title": "[python] pandas groupby와 agg를 활용한 데이터 집계 및 요약 통계 분석",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224469201149",
+   "title": "[jsp] servlet 연동 기초 정리",
+   "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224469191455",
+   "title": "[jsp] servlet 회원 정보 처리 테스트",
+   "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224469184999",
+   "title": "[jsp] servlet 실습",
+   "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224469166290",
+   "title": "[python] matplotlib 그래프 기초 정리",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224469153844",
+   "title": "[github] Git 및 GitHub CLI 설정 및 초기화 가이드",
+   "category": "Util",
    "date": null
   },
   {
@@ -791,9 +1997,117 @@
    "date": null
   },
   {
+   "logNo": "224468437577",
+   "title": "[LAB] Naver Blog Automation / Draft MCP (naver-blog-mcp)",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224468424234",
+   "title": "[LAB] 기존 패턴 기반 유저 연주감 리듬 게임 레이턴시 보정 시스템",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224468391480",
+   "title": "[PRD] PitchFlow ( YIN 알고리즘 기반 97건반 실시간 피치 & MIDI 폭포수 시각화 툴 )",
+   "category": "Idea",
+   "date": null
+  },
+  {
+   "logNo": "224468386854",
+   "title": "[PRD] 데스크톱 라이브 뉴스 팝업 알림 서비스: FlashNews Desktop",
+   "category": "Idea",
+   "date": null
+  },
+  {
+   "logNo": "224468385937",
+   "title": "[PRD] Product Requirement Document",
+   "category": "Idea",
+   "date": null
+  },
+  {
+   "logNo": "224468350872",
+   "title": "[etc] 그룹웨어(Groupware)",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224468123273",
+   "title": "[html,js,css] html-midi-viewer/piano",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224465918210",
+   "title": "[Github][CLI] 대화형 인터페이스(Interactive)로 생성",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224465913283",
+   "title": "[Github][CLI] 현재 디렉터리의 코드를 새 비공개 저장소로 올릴 때",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224465662497",
+   "title": "[git] git log --oneline",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224465558884",
+   "title": "[project] Screenshot to Text",
+   "category": "Idea",
+   "date": null
+  },
+  {
+   "logNo": "224463314717",
+   "title": "[python] uvicorn",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224463243041",
+   "title": "[design] 모션 그래픽 설계 과정 (예시 프로젝트)",
+   "category": "Idea",
+   "date": null
+  },
+  {
+   "logNo": "224463240554",
+   "title": "[design] 모션 그래픽 설계 과정",
+   "category": "Design",
+   "date": null
+  },
+  {
+   "logNo": "224463197230",
+   "title": "[etc] CLI, TUI, GUI",
+   "category": "기타",
+   "date": null
+  },
+  {
    "logNo": "224463189991",
    "title": "[AI] 학습과 서빙을 분리하는 이유, 그리고 모델 아티팩트의 역할",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224463185732",
+   "title": "[html,js,css] DOM 트리",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224463181391",
+   "title": "[spring] MVC",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224463172308",
+   "title": "[etc] KPI",
+   "category": "기타",
    "date": null
   },
   {
@@ -815,15 +2129,45 @@
    "date": null
   },
   {
+   "logNo": "224463120532",
+   "title": "[etc] 대표값, 평균, 중앙값",
+   "category": "기타",
+   "date": null
+  },
+  {
    "logNo": "224463114826",
    "title": "[AI] 예측 정확도, 모니터링, 경보 시스템",
    "category": "AI",
    "date": null
   },
   {
+   "logNo": "224462738207",
+   "title": "Still Learning",
+   "category": "음악",
+   "date": null
+  },
+  {
+   "logNo": "224462711505",
+   "title": "BrainFlow",
+   "category": "음악",
+   "date": null
+  },
+  {
    "logNo": "224462687539",
    "title": "[AI][prompt] png -> gif",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224462682988",
+   "title": "[project][web] Elements 카드 게임",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224462004471",
+   "title": "[spring] MapStruct",
+   "category": "Spring",
    "date": null
   },
   {
@@ -839,15 +2183,201 @@
    "date": null
   },
   {
+   "logNo": "224461113027",
+   "title": "[project][java] java-qwertypiano (sustain, reverb)",
+   "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224461091955",
+   "title": "[qwerty piano][sheet] LEE HI - 한숨 BREATHE",
+   "category": "qwertypiano",
+   "date": null
+  },
+  {
+   "logNo": "224461072695",
+   "title": "[qwerty piano] sheets - Main Repository",
+   "category": "qwertypiano",
+   "date": null
+  },
+  {
+   "logNo": "224461057496",
+   "title": "[project][java] java-qwertypiano (transpose:range)",
+   "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224461045984",
+   "title": "[project][java] java-qwertypiano (update: midi device)",
+   "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224461041932",
+   "title": "[project][java] qwertypiano (update : transpose)",
+   "category": "Java",
+   "date": null
+  },
+  {
    "logNo": "224460209695",
    "title": "[AI][LINK] 바이브 코딩 - 우리집 물건 검색창 만들기",
    "category": "AI",
    "date": null
   },
   {
+   "logNo": "224460194554",
+   "title": "[github] t20261031PM0405",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224460184782",
+   "title": "[security] SSL (Secure Sockets Layer)",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224460181825",
+   "title": "[security] MySQL .pem Key Security Best Practices",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224460165336",
+   "title": "[spring] ConnectException : Public Key Retrieval is not allowed",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224460091680",
+   "title": "[util][link] VARO SW | Magnetic Keyboard & Hall Effect Driver",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224460030888",
+   "title": "[project][spring] T-market",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224460026887",
+   "title": "[project][web] qwerty piano music sheet view/play",
+   "category": "qwertypiano",
+   "date": null
+  },
+  {
+   "logNo": "224460023365",
+   "title": "[project][web] BMS - freetempo mode",
+   "category": "freetempo",
+   "date": null
+  },
+  {
+   "logNo": "224460016467",
+   "title": "[plan][python] chord-recommend",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224459993136",
+   "title": "[project][python] py-pdf-chord-guide",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224459984617",
+   "title": "[project][java] qwertypiano",
+   "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224459972744",
+   "title": "[project][midi to VP] group note",
+   "category": "qwertypiano",
+   "date": null
+  },
+  {
+   "logNo": "224459967029",
+   "title": "[project] MIDI to Virtual Piano converter (qwerty)",
+   "category": "qwertypiano",
+   "date": null
+  },
+  {
+   "logNo": "224459939025",
+   "title": "[project][web_bms_editor] readme.md",
+   "category": "Idea",
+   "date": null
+  },
+  {
+   "logNo": "224459937113",
+   "title": "[project][web_bms_editor]  현재 개발 내역 (test)",
+   "category": "Idea",
+   "date": null
+  },
+  {
    "logNo": "224459935933",
    "title": "[project][web_bms_editor] AGENTS.md",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224459927114",
+   "title": "[project][blog] API Specification (Posts & Members)",
+   "category": "Idea",
+   "date": null
+  },
+  {
+   "logNo": "224459234626",
+   "title": "[spring] @Configuration, @Bean - SecurityFilterChain",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224459222846",
+   "title": "[etc] .DS-Store 제거 및 Git 제외",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224459005970",
+   "title": "[spring] CSRF - security",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224458912299",
+   "title": "[gradle] Thumbnailator",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224458909523",
+   "title": "[spring] @SpringBootTest @Test",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224458906043",
+   "title": "[spring] @Configuration",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224458727656",
+   "title": "[spring] @Builder",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224458674495",
+   "title": "[spring][thymeleaf] empty.html",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224457900436",
+   "title": "[python][powershell] \\.venv\\Scripts\\Activate.ps1 파일을 로드할 수 없습니다.",
+   "category": "Python",
    "date": null
   },
   {
@@ -869,9 +2399,21 @@
    "date": null
   },
   {
+   "logNo": "224457813409",
+   "title": "[etc] Apache Kafka",
+   "category": "기타",
+   "date": null
+  },
+  {
    "logNo": "224457809147",
    "title": "[AI] MLOps",
    "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224457806982",
+   "title": "[etc] DevOps",
+   "category": "기타",
    "date": null
   },
   {
@@ -899,6 +2441,24 @@
    "date": null
   },
   {
+   "logNo": "224457785680",
+   "title": "[python] FastAPI",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224457781368",
+   "title": "[python] flask",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224457778275",
+   "title": "[python] Django",
+   "category": "Python",
+   "date": null
+  },
+  {
    "logNo": "224457775823",
    "title": "[AI] MAE, RMSE, MAPE",
    "category": "AI",
@@ -917,165 +2477,99 @@
    "date": null
   },
   {
-   "logNo": "224442622645",
-   "title": "JQuery, JSP 객체 데이터를 활용한 Radio 및 Select 박스 자동 선택 (Gemini)",
-   "category": "AI",
+   "logNo": "224455911527",
+   "title": "[spring][gradle] runtimeOnly 'com.h2database:h2'",
+   "category": "Spring",
    "date": null
   },
   {
-   "logNo": "224425838320",
-   "title": "[AI] Video Mining",
-   "category": "AI",
+   "logNo": "224455617133",
+   "title": "[js] result.replaceChildren();",
+   "category": "Web",
    "date": null
   },
   {
-   "logNo": "224425837336",
-   "title": "[AI] 영상 주제 파악 프로토타입",
-   "category": "AI",
+   "logNo": "224455471060",
+   "title": "[spring] ResponseEntity",
+   "category": "Spring",
    "date": null
   },
   {
-   "logNo": "224417721850",
-   "title": "[AI] Google AI Studio",
-   "category": "AI",
+   "logNo": "224455405548",
+   "title": "[link][spring][JPA] Spring Data JPA - Query Methods (쿼리 메서드)",
+   "category": "Spring",
    "date": null
   },
   {
-   "logNo": "224417692669",
-   "title": "[AI] AI 프로젝트 결과물 ZIP 파일 요청 가이드",
-   "category": "AI",
+   "logNo": "224455385980",
+   "title": "[Spring] JPQL 사용 (기본 방식)",
+   "category": "Spring",
    "date": null
   },
   {
-   "logNo": "224413943084",
-   "title": "[AI] 3~4시간 동영상, 자막이나 음성 안내 없어도 요약가능?",
-   "category": "AI",
+   "logNo": "224455167682",
+   "title": "[link][spring] JPA Entity Model Mapping & Expression Engine Description",
+   "category": "Spring",
    "date": null
   },
   {
-   "logNo": "224412313720",
-   "title": "Agent AI(인공지능 에이전트) 개발자",
-   "category": "AI",
+   "logNo": "224455158683",
+   "title": "[spring][thymeleaf] #temporals, #dates",
+   "category": "Spring",
    "date": null
   },
   {
-   "logNo": "224403566620",
-   "title": "[youtube] GPT-6 Astra",
-   "category": "AI",
+   "logNo": "224455138320",
+   "title": "[etc] Robocopy",
+   "category": "기타",
    "date": null
   },
   {
-   "logNo": "224403562425",
-   "title": "[AI] Stitch - Design with AI",
-   "category": "AI",
+   "logNo": "224455133449",
+   "title": "[spring] @SessionAttributes",
+   "category": "Spring",
    "date": null
   },
   {
-   "logNo": "224535496995",
-   "title": "java jdbc PrepareStatement %",
-   "category": "Java",
+   "logNo": "224454318934",
+   "title": "[spring] annotation",
+   "category": "Spring",
    "date": null
   },
   {
-   "logNo": "224535495983",
-   "title": "Java 멀티스레드와 Synchronized(동기화) 기초 예제",
-   "category": "Java",
+   "logNo": "224454028558",
+   "title": "[Spring][JPA] Dirty Checking",
+   "category": "Spring",
    "date": null
   },
   {
-   "logNo": "224535490076",
-   "title": "Java 예제_ phone.txt 파일 읽기·검색·저장 프로그램 구현하기",
-   "category": "Java",
+   "logNo": "224453883183",
+   "title": "<html lang=\"ko\">",
+   "category": "Web",
    "date": null
   },
   {
-   "logNo": "224532672846",
-   "title": "자바(Java)로 만드는 커스텀 PC 키보드 MIDI 컨트롤러 (단축키 기능 추가)",
-   "category": "Java",
+   "logNo": "224453785431",
+   "title": "[spring] JPA",
+   "category": "Spring",
    "date": null
   },
   {
-   "logNo": "224498417582",
-   "title": "[java] record",
-   "category": "Java",
+   "logNo": "224452415108",
+   "title": "[test] Playwright",
+   "category": "기타",
    "date": null
   },
   {
-   "logNo": "224493327122",
-   "title": "[AGENTS.md] java-qwertypiano",
-   "category": "Java",
+   "logNo": "224452183963",
+   "title": "[PHP][LINK] PHP2Shell 긴급 패치, 홈페이지 운영자가 지금 확인할 5가지",
+   "category": "기타",
    "date": null
   },
   {
-   "logNo": "224482169748",
-   "title": "[JAVA] 고위험 보안 이슈인 자바4셸(Java4Shell, CVE-2026-114938)",
-   "category": "Java",
-   "date": null
-  },
-  {
-   "logNo": "224469231326",
-   "title": "[java] JDBC PreparedStatements 사용 시 LIKE 문 오류 해결법",
-   "category": "Java",
-   "date": null
-  },
-  {
-   "logNo": "224469229190",
-   "title": "[java] 공유 자원에 대한 동시 접근 제어 및 Thread 동기화 원리 이해하기",
-   "category": "Java",
-   "date": null
-  },
-  {
-   "logNo": "224469226764",
-   "title": "[java] 예제: phone.txt 파일 읽기·검색·저장 프로그램 구현하기",
-   "category": "Java",
-   "date": null
-  },
-  {
-   "logNo": "224469201149",
-   "title": "[jsp] servlet 연동 기초 정리",
-   "category": "Java",
-   "date": null
-  },
-  {
-   "logNo": "224469191455",
-   "title": "[jsp] servlet 회원 정보 처리 테스트",
-   "category": "Java",
-   "date": null
-  },
-  {
-   "logNo": "224469184999",
-   "title": "[jsp] servlet 실습",
-   "category": "Java",
-   "date": null
-  },
-  {
-   "logNo": "224461113027",
-   "title": "[project][java] java-qwertypiano (sustain, reverb)",
-   "category": "Java",
-   "date": null
-  },
-  {
-   "logNo": "224461057496",
-   "title": "[project][java] java-qwertypiano (transpose:range)",
-   "category": "Java",
-   "date": null
-  },
-  {
-   "logNo": "224461045984",
-   "title": "[project][java] java-qwertypiano (update: midi device)",
-   "category": "Java",
-   "date": null
-  },
-  {
-   "logNo": "224461041932",
-   "title": "[project][java] qwertypiano (update : transpose)",
-   "category": "Java",
-   "date": null
-  },
-  {
-   "logNo": "224459984617",
-   "title": "[project][java] qwertypiano",
-   "category": "Java",
+   "logNo": "224448733116",
+   "title": "[spring][thymeleaf][bootstrap] th:onclick=\"| ... |\"",
+   "category": "Spring",
    "date": null
   },
   {
@@ -1085,9 +2579,129 @@
    "date": null
   },
   {
+   "logNo": "224447645064",
+   "title": "[etc] Simple & Easy Notification Service",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224447402013",
+   "title": "[spring] @RequestBody",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224446742108",
+   "title": "[spring][gradle] jsp jstl api",
+   "category": "Spring",
+   "date": null
+  },
+  {
    "logNo": "224446738254",
    "title": "[jsp] .jsp prefix c, fmt",
    "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224446718334",
+   "title": "[spring] application.properties (jsp )",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224446439689",
+   "title": "[spring] security",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224446384876",
+   "title": "[spring] @RestController",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224446383850",
+   "title": "[spring] @ResponseEntity",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224446382772",
+   "title": "[mysql] limit",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224446380890",
+   "title": "[spring] @PathVariable",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224446345446",
+   "title": "[spring][mybatis] @Param",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224446344219",
+   "title": "[spring] @Transactional",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224446253538",
+   "title": "[spring] @Autowired, @RequiredArgsConstructor",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224446250968",
+   "title": "[spring] MVC, IoC, DI",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224446246575",
+   "title": "[spring] @JsonFormat",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224443471195",
+   "title": "REST API",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224442622645",
+   "title": "JQuery, JSP 객체 데이터를 활용한 Radio 및 Select 박스 자동 선택 (Gemini)",
+   "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224442620454",
+   "title": "mybatis % 연산자를 활용할 때 (Gemini)",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224442407924",
+   "title": "Spring MVC (Spring Legacy) 기반 MyBatis 연동 및 프로젝트 기본 구성요소에 대한 요약 (Gemini)",
+   "category": "Spring",
+   "date": null
+  },
+  {
+   "logNo": "224439883982",
+   "title": "[etc] SQLite Limitations and Workarounds",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224436296042",
+   "title": "[python] matplotlib 기온 데이터 결측치 처리 및 박스플롯(Box Plot) 시각화",
+   "category": "Python",
    "date": null
   },
   {
@@ -1151,9 +2765,69 @@
    "date": null
   },
   {
+   "logNo": "224426878457",
+   "title": "[etc] 오버라이딩과 오버로딩",
+   "category": "기타",
+   "date": null
+  },
+  {
+   "logNo": "224425838320",
+   "title": "[AI] Video Mining",
+   "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224425837336",
+   "title": "[AI] 영상 주제 파악 프로토타입",
+   "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224425827373",
+   "title": "[node.js] Jupyter Notebook 커널(ijavascript) 설치 및 트러블슈팅 가이드",
+   "category": "Web",
+   "date": null
+  },
+  {
    "logNo": "224424743994",
    "title": "[node.js] VS Code에서 Node.js/자바스크립트 주피터 노트북 설정하기 (Deno 커널)",
    "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224424727628",
+   "title": "[node.js] Jupyter Notebook Node.js 커널 설치 가이드",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224424423538",
+   "title": "[util] Installing MariaDB with Winget",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224423045682",
+   "title": "[oracle] DB SCOTT 계정 생성 및 권한 부여 스크립트",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224423042463",
+   "title": "[oracle] OS 인증을 이용한 로컬 접속 (서버 내부에서 접속)",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224422484479",
+   "title": "[util] winget install script (txt file read)",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224422471679",
+   "title": "[util] winget install script",
+   "category": "Util",
    "date": null
   },
   {
@@ -1253,6 +2927,144 @@
    "date": null
   },
   {
+   "logNo": "224418522437",
+   "title": "[node.js] chzzk chat test",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224417721850",
+   "title": "[AI] Google AI Studio",
+   "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224417704088",
+   "title": "[Github] Wiki",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224417692669",
+   "title": "[AI] AI 프로젝트 결과물 ZIP 파일 요청 가이드",
+   "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224417689142",
+   "title": "[util] Ableton Live 12",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224417688042",
+   "title": "[ffmpeg] mp4 > gif (scale=1080)",
+   "category": "Design",
+   "date": null
+  },
+  {
+   "logNo": "224417685483",
+   "title": "[util] 반디캠2024",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224417682121",
+   "title": "[util] atomic parsley",
+   "category": "Util",
+   "date": null
+  },
+  {
+   "logNo": "224416256836",
+   "title": "[oracle] alter sequence",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224416252318",
+   "title": "[design][node.js] chatting",
+   "category": "Web",
+   "date": null
+  },
+  {
+   "logNo": "224415909421",
+   "title": "[Oracle SQL Developer ERD/관계형 모델 열기 단계]",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224415902570",
+   "title": "[oracle] 인라인뷰",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224415900229",
+   "title": "[oracle] sequence",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224415718392",
+   "title": "[oracle] 데이터사전",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224415716550",
+   "title": "[oracle] rollback",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224415703857",
+   "title": "[database] 트랜잭션",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224414765148",
+   "title": "[oracle] ROWNUM 사용 시 주의사항",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224414601000",
+   "title": "[ffmpeg][error] Could not enumerate audio only devices",
+   "category": "Design",
+   "date": null
+  },
+  {
+   "logNo": "224414518625",
+   "title": "[python] mouse > screenshot",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224414513841",
+   "title": "[python] 간단한 전체 화면 캡처",
+   "category": "Python",
+   "date": null
+  },
+  {
+   "logNo": "224413943084",
+   "title": "[AI] 3~4시간 동영상, 자막이나 음성 안내 없어도 요약가능?",
+   "category": "AI",
+   "date": null
+  },
+  {
+   "logNo": "224413386266",
+   "title": "[oracle] IN, ANY",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224413345705",
+   "title": "[oracle] subquery",
+   "category": "DB",
+   "date": null
+  },
+  {
    "logNo": "224412436949",
    "title": "[java] 상속 (Inheritance)",
    "category": "Java",
@@ -1262,6 +3074,12 @@
    "logNo": "224412328163",
    "title": "[java] StaticTest.java",
    "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224412313720",
+   "title": "Agent AI(인공지능 에이전트) 개발자",
+   "category": "AI",
    "date": null
   },
   {
@@ -1286,6 +3104,114 @@
    "logNo": "224412150119",
    "title": "[java] 객체배열, 참조형, 객체지향, 클래스, 클래스 구성, 생성자, this, 가비지컬렉션, 메소드 오버로딩, 접근 지정자",
    "category": "Java",
+   "date": null
+  },
+  {
+   "logNo": "224411427365",
+   "title": "[oracle] 2026-09-14 (3)",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224411413460",
+   "title": "[Oracle] Outer Join (+ 표기법)  정리",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224411400087",
+   "title": "[Oracle] Join - SQL-99 / Oracle 전용 (구문법)",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224411057400",
+   "title": "[oracle] join",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224410915000",
+   "title": "[oracle] 등가조인, 비등가조인, 자체조인",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224410871584",
+   "title": "[oracle] rollup, cube",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224410832367",
+   "title": "[oracle] instr",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224410828939",
+   "title": "[oracle] case when",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224410827197",
+   "title": "[oracle] decode 함수",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224410824305",
+   "title": "[oracle] NVL, NVL2",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224410815298",
+   "title": "[oracle] to_number",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224410091687",
+   "title": "[etc] winget install -e --id Oracle.JDK.21",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224410090124",
+   "title": "[oracle] JDK 21 downloads",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224410087527",
+   "title": "[oracle] SQL Developer Downloads",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224410086337",
+   "title": "[oracle] Express Edition (XE) Downloads",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224407374918",
+   "title": "[oracle] sql developer 캐시 폴더 삭제",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224407193443",
+   "title": "[oracle] create user",
+   "category": "DB",
+   "date": null
+  },
+  {
+   "logNo": "224407189737",
+   "title": "[oracle] 코드 편집기 : 완성 인사이트 설정",
+   "category": "DB",
    "date": null
   },
   {
@@ -1625,1155 +3551,9 @@
    "date": null
   },
   {
-   "logNo": "224535432629",
-   "title": "neon",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224535427208",
-   "title": "drop_radar",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224531498847",
-   "title": "hello, world! (cpp)",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224519157222",
-   "title": "RSS 피드 만들기 - Counter",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224515993982",
-   "title": "[2026 마이 블로그 리포트] 데이터로 엮어보는 내 블로그 책",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224513516497",
-   "title": "[test] JSON 기반 커스텀 언어 초간단 컴파일러 흉내내기",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224511016526",
-   "title": "키워드·의미 분석 검색의 부정어 오류, 어떻게 해결해야 할까?",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224511007399",
-   "title": "실시간 OBS 음성 자막 및 비속어 필터링 설정 방법",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224511004011",
-   "title": "Cut the Fluff: How Dynamic Unit Slicing Transforms Multimodal Video Summaries",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224510984191",
-   "title": "FrameChronicle: Automated Video-to-Text Chunking and Visual Analysis Pipeline",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224510913033",
-   "title": "LyricLens: Find Songs by Meaning, Not Just Words",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224510908605",
-   "title": "Snap-to-Code: Turning Static Screenshots into Editable Snippets in One Click",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224509505531",
-   "title": "사서 두 명 - 키워드, 의미 검색",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224508364505",
-   "title": "SecurityBoard",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224508148113",
-   "title": "용어정리 - 패턴, 규칙, 알고리즘, 지도학습, 비지도학습",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224508145388",
-   "title": "분석",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224500988445",
-   "title": "키워드 - 검색량, 포화도에 대해 정리",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224500969319",
-   "title": "NAEO 친구 초대 이벤트",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224499660444",
-   "title": "Product Concept: Unified Composition & Rhythm Pattern Studio",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224499614848",
-   "title": "사운데이션처럼 같이 찍는 리듬게임 채보 에디터, 가능할까?",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224498177362",
-   "title": "[RSS] 뉴스·주식 RSS 수집부터 중요 알람 필터링, 워드클라우드 시각화까지 한 번에 잇는 파이프라인",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224498146801",
-   "title": "[LAB] 화면 인식 작업 기록기",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224498138474",
-   "title": "[etc] Physical Macros Explained: Hardware Automation, Signal Converters, and Detection Limits",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224498133846",
-   "title": "[etc] 피지컬 매크로",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224498131341",
-   "title": "[COMPILER] 바이브 코딩과 컴파일러",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224498126269",
-   "title": "[LAB] 실습 자료 놓치지 않기! 원격 강사 폴더 감시 및 자동 복사 방법",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224498121040",
-   "title": "[.sf] 사운드 폰트 레이어화",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224497069319",
-   "title": "[etc] Supabase",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224496938326",
-   "title": "[LAB] Recording the Feel on a Noteless Track: Real-Time Rhythm Game Pattern Creation Guide",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224496932219",
-   "title": "[LAB] 커스텀 패턴 생성·공유",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224492976520",
-   "title": "[templates] sequence diagram",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224492957316",
-   "title": "[templates] useCase diagram",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224483512437",
-   "title": "[FONT] 산돌구름 - 폰트 플랫폼",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224483145866",
-   "title": "폰트 렌더링으로 학습 데이터를 만든 뒤 스크린샷 텍스트를 인식",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224483140054",
-   "title": "Consolas 폰트 전용 스크린샷 텍스트 인식(OCR) 프로그램",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224481818738",
-   "title": "[MATH] 수치 미분 및 중앙차분법 구현",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224481811028",
-   "title": "[MATH] 중앙차분법(Central Difference Method) 사용 이유",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224481792907",
-   "title": "[MATH]  가장 쉬운 1차원 수치미분 기초 코드 및 예시",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224481752892",
-   "title": "[MATH]  수치미분 1차 버전 numerical derivative",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224481739568",
-   "title": "[MATH]  연쇄법칙 - chain rule",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224481732650",
-   "title": "[MATH] 편미분 - partical derivative",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224479116888",
-   "title": "[EVENT][LINK] 라이온즈 우승 기념 삼성전자 대축제",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224474067768",
-   "title": "[etc] Google Colaboratory(Colab)를 사용하는 가장 핵심적인 이유",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224474064432",
-   "title": "[etc] 프로그래밍에서 스켈레톤",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224474021178",
-   "title": "[etc] 리드타임(Lead Time)",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224468437577",
-   "title": "[LAB] Naver Blog Automation / Draft MCP (naver-blog-mcp)",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224468424234",
-   "title": "[LAB] 기존 패턴 기반 유저 연주감 리듬 게임 레이턴시 보정 시스템",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224468350872",
-   "title": "[etc] 그룹웨어(Groupware)",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224463197230",
-   "title": "[etc] CLI, TUI, GUI",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224463172308",
-   "title": "[etc] KPI",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224463120532",
-   "title": "[etc] 대표값, 평균, 중앙값",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224460184782",
-   "title": "[security] SSL (Secure Sockets Layer)",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224457813409",
-   "title": "[etc] Apache Kafka",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224457806982",
-   "title": "[etc] DevOps",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224455138320",
-   "title": "[etc] Robocopy",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224452415108",
-   "title": "[test] Playwright",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224452183963",
-   "title": "[PHP][LINK] PHP2Shell 긴급 패치, 홈페이지 운영자가 지금 확인할 5가지",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224447645064",
-   "title": "[etc] Simple & Easy Notification Service",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224443471195",
-   "title": "REST API",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224439883982",
-   "title": "[etc] SQLite Limitations and Workarounds",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224426878457",
-   "title": "[etc] 오버라이딩과 오버로딩",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224403657086",
-   "title": "[etc] synchronous, asynchronous",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224403576904",
-   "title": "[etc] JSONPlaceholder - Free Fake REST API",
-   "category": "기타",
-   "date": null
-  },
-  {
-   "logNo": "224535686257",
-   "title": "np.nditer(x, op_flags=['readwrite'])",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224535680199",
-   "title": "np.nditer(a, flags=['multi_index'])",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224535677849",
-   "title": "np.nditer",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224535618558",
-   "title": "Python 예제모음 2",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224535616265",
-   "title": "Python 예제모음 1",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224532669633",
-   "title": "Python MIDI to osu!mania 비트맵 변환",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224531424962",
-   "title": "Web Audio API로 직접 만드는 로컬 SFZ 파서, MIDI 플레이어",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224531420723",
-   "title": "자동 샘플링 파이썬 스크립트: MIDI 생성 및 오디오 분할/증폭",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224531418234",
-   "title": "파이썬으로 오디오 샘플 슬라이스 및 SFZ 파일 생성하기",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224531414143",
-   "title": "VST → SFZ",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224531399944",
-   "title": "PyQt5와 Blogger API를 활용한 HTML 자동 포스팅 프로그램 만들기",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224531397352",
-   "title": "파이썬 코드를 EXE 실행 파일로 만드는 방법",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224531387142",
-   "title": "파이썬으로 MP4를 움직이는 SVG로 만들기(OpenCV + vtracer)",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224509473032",
-   "title": "Python Pandas DataFrame으로 문장별 단어 등장 횟수 정리하기",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224508543619",
-   "title": "파이썬 유클리드 거리, 코사인 유사도",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224508172111",
-   "title": "파이썬 - 시퀀스 매칭",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224501169612",
-   "title": "파이썬 음악 장르 BPM 분석 방법 정리",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224499565307",
-   "title": "Streamlit Free Deployment Options vs. Paid Plans: Key Differences",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224499524857",
-   "title": "파이썬 Streamlit 기초 예제",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224499475629",
-   "title": "파이썬 predict_proba 코드 예시 및 결과",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224495877201",
-   "title": "[AI][PYTHON] 로지스틱 회귀 <예측>",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224482162317",
-   "title": "[AI] Python Scikit-Learn LinearRegression",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224482152001",
-   "title": "[python] .reshape(-1)",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224481787326",
-   "title": "[MATH]  파이썬 다변수 수치미분 코드 분석",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224481775660",
-   "title": "[python] np.zeros_like(x)",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224481764907",
-   "title": "[MATH]  NumPy 수치미분",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224481631320",
-   "title": "[python] agg, group by",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224474062540",
-   "title": "[python] numPy np.polyfit",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224474058917",
-   "title": "[python] 심슨의 역설",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224474055132",
-   "title": "[python] fastAPI",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224472661146",
-   "title": "[python] Pandas에서 DataFrame의 컬럼 이름을 변경",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224471850792",
-   "title": "[python] pandas : quantile()",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224471831550",
-   "title": "[python] pandas groupby",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224471745967",
-   "title": "[python] 결측제외, 양쪽 끝 5%씩 잘라낸 평균,  최빈값 여러개 일때 대표값 선택",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224471635874",
-   "title": "[python] loc[ ], agg( ), fillna()",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224471617513",
-   "title": "[python] isna()",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224469224574",
-   "title": "[python] 객체지향 프로그래밍(OOP): 클래스 설계 및 변경 메서드 실습",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224469222788",
-   "title": "[python] pandas series와 DataFrame 생성, 인덱싱, NumPy 배열 생성 및 T(전치) 연산 다루기",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224469217504",
-   "title": "[python] pandas 엑셀 및 csv 파일 불러오기, 저장 및 데이터 프레임 기본 탐색 (head, info)",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224469209386",
-   "title": "[python] pandas groupby와 agg를 활용한 데이터 집계 및 요약 통계 분석",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224469166290",
-   "title": "[python] matplotlib 그래프 기초 정리",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224463314717",
-   "title": "[python] uvicorn",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224460016467",
-   "title": "[plan][python] chord-recommend",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224459993136",
-   "title": "[project][python] py-pdf-chord-guide",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224457900436",
-   "title": "[python][powershell] \\.venv\\Scripts\\Activate.ps1 파일을 로드할 수 없습니다.",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224457785680",
-   "title": "[python] FastAPI",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224457781368",
-   "title": "[python] flask",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224457778275",
-   "title": "[python] Django",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224436296042",
-   "title": "[python] matplotlib 기온 데이터 결측치 처리 및 박스플롯(Box Plot) 시각화",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224414518625",
-   "title": "[python] mouse > screenshot",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224414513841",
-   "title": "[python] 간단한 전체 화면 캡처",
-   "category": "Python",
-   "date": null
-  },
-  {
-   "logNo": "224522827905",
-   "title": "Spring Boot NoResourceFoundException 루트 경로 해결 방법 정리",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224522764415",
-   "title": "Failed to bind properties under 'spring.security.user'",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224502514566",
-   "title": "React JWT 인증 흐름 정리 (Spring Boot 연동)",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224502392474",
-   "title": "MySQLPublic Key Retrieval is not allowed 오류 해결 방법 JDBC·Spring",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224498428465",
-   "title": "next.js & springboot 장점, 단점, 주의사항",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224495991542",
-   "title": "[JPA] diagram >> jpa lombok convert",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224483215408",
-   "title": "[react.js][spring] T2026-11-19",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224479107496",
-   "title": "[Youtube] Before spring ends, visualized using falling note.",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224474372777",
-   "title": "[spring] CORS Configuration Explanation",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224463181391",
-   "title": "[spring] MVC",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224462004471",
-   "title": "[spring] MapStruct",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224460165336",
-   "title": "[spring] ConnectException : Public Key Retrieval is not allowed",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224460030888",
-   "title": "[project][spring] T-market",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224459234626",
-   "title": "[spring] @Configuration, @Bean - SecurityFilterChain",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224459005970",
-   "title": "[spring] CSRF - security",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224458912299",
-   "title": "[gradle] Thumbnailator",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224458909523",
-   "title": "[spring] @SpringBootTest @Test",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224458906043",
-   "title": "[spring] @Configuration",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224458727656",
-   "title": "[spring] @Builder",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224458674495",
-   "title": "[spring][thymeleaf] empty.html",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224455911527",
-   "title": "[spring][gradle] runtimeOnly 'com.h2database:h2'",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224455471060",
-   "title": "[spring] ResponseEntity",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224455405548",
-   "title": "[link][spring][JPA] Spring Data JPA - Query Methods (쿼리 메서드)",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224455385980",
-   "title": "[Spring] JPQL 사용 (기본 방식)",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224455167682",
-   "title": "[link][spring] JPA Entity Model Mapping & Expression Engine Description",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224455158683",
-   "title": "[spring][thymeleaf] #temporals, #dates",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224455133449",
-   "title": "[spring] @SessionAttributes",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224454318934",
-   "title": "[spring] annotation",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224454028558",
-   "title": "[Spring][JPA] Dirty Checking",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224453785431",
-   "title": "[spring] JPA",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224448733116",
-   "title": "[spring][thymeleaf][bootstrap] th:onclick=\"| ... |\"",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224447402013",
-   "title": "[spring] @RequestBody",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224446742108",
-   "title": "[spring][gradle] jsp jstl api",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224446718334",
-   "title": "[spring] application.properties (jsp )",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224446439689",
-   "title": "[spring] security",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224446384876",
-   "title": "[spring] @RestController",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224446383850",
-   "title": "[spring] @ResponseEntity",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224446380890",
-   "title": "[spring] @PathVariable",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224446345446",
-   "title": "[spring][mybatis] @Param",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224446344219",
-   "title": "[spring] @Transactional",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224446253538",
-   "title": "[spring] @Autowired, @RequiredArgsConstructor",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224446250968",
-   "title": "[spring] MVC, IoC, DI",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224446246575",
-   "title": "[spring] @JsonFormat",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224442620454",
-   "title": "mybatis % 연산자를 활용할 때 (Gemini)",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224442407924",
-   "title": "Spring MVC (Spring Legacy) 기반 MyBatis 연동 및 프로젝트 기본 구성요소에 대한 요약 (Gemini)",
-   "category": "Spring",
-   "date": null
-  },
-  {
-   "logNo": "224483473419",
-   "title": "[opencode] Database is not empty and has no session table at <anonymous>",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224460181825",
-   "title": "[security] MySQL .pem Key Security Best Practices",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224446382772",
-   "title": "[mysql] limit",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224423045682",
-   "title": "[oracle] DB SCOTT 계정 생성 및 권한 부여 스크립트",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224423042463",
-   "title": "[oracle] OS 인증을 이용한 로컬 접속 (서버 내부에서 접속)",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224416256836",
-   "title": "[oracle] alter sequence",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224415909421",
-   "title": "[Oracle SQL Developer ERD/관계형 모델 열기 단계]",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224415902570",
-   "title": "[oracle] 인라인뷰",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224415900229",
-   "title": "[oracle] sequence",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224415718392",
-   "title": "[oracle] 데이터사전",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224415716550",
-   "title": "[oracle] rollback",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224415703857",
-   "title": "[database] 트랜잭션",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224414765148",
-   "title": "[oracle] ROWNUM 사용 시 주의사항",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224413386266",
-   "title": "[oracle] IN, ANY",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224413345705",
-   "title": "[oracle] subquery",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224411427365",
-   "title": "[oracle] 2026-09-14 (3)",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224411413460",
-   "title": "[Oracle] Outer Join (+ 표기법)  정리",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224411400087",
-   "title": "[Oracle] Join - SQL-99 / Oracle 전용 (구문법)",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224411057400",
-   "title": "[oracle] join",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224410915000",
-   "title": "[oracle] 등가조인, 비등가조인, 자체조인",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224410871584",
-   "title": "[oracle] rollup, cube",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224410832367",
-   "title": "[oracle] instr",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224410828939",
-   "title": "[oracle] case when",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224410827197",
-   "title": "[oracle] decode 함수",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224410824305",
-   "title": "[oracle] NVL, NVL2",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224410815298",
-   "title": "[oracle] to_number",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224410091687",
-   "title": "[etc] winget install -e --id Oracle.JDK.21",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224410090124",
-   "title": "[oracle] JDK 21 downloads",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224410087527",
-   "title": "[oracle] SQL Developer Downloads",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224410086337",
-   "title": "[oracle] Express Edition (XE) Downloads",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224407374918",
-   "title": "[oracle] sql developer 캐시 폴더 삭제",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224407193443",
-   "title": "[oracle] create user",
-   "category": "DB",
-   "date": null
-  },
-  {
-   "logNo": "224407189737",
-   "title": "[oracle] 코드 편집기 : 완성 인사이트 설정",
-   "category": "DB",
+   "logNo": "224404388911",
+   "title": "[vst] velvet guitars fragment",
+   "category": "음악",
    "date": null
   },
   {
@@ -2795,201 +3575,9 @@
    "date": null
   },
   {
-   "logNo": "224531408563",
-   "title": "input search component - html, js, css",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224504139427",
-   "title": "shadcn/ui",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224503928585",
-   "title": "Next.js 16 · Clerk · Supabase — 게시판",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224502925867",
-   "title": "Next.js 16 + Clerk + Supabase 블로그 만들기 — RLS 권한 설정 기록",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224502404679",
-   "title": "react.js, typescript에서 useState<string | null>(null)",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224498103723",
-   "title": "[jsx] if-else 대신 ||",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224498098378",
-   "title": "[jsx] value?.error &&",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224498084635",
-   "title": "[react.js] useActionState",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224498077506",
-   "title": "[TAILWIND] p-2 (padding)",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224498073955",
-   "title": "[TAILWIND] mt-20",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224498068962",
-   "title": "[TAILWIND] transition-colors",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224498061396",
-   "title": "[TAILWIND] mx-auto",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224498058733",
-   "title": "[TAILWIND] max-w-sm",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224494728194",
-   "title": "[next.js] todos",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224490045812",
-   "title": "[opencode] npm : 이 시스템에서 스크립트를 실행할 수 없으므로 C:\\Program Files\\nodejs\\npm.ps1 파일을 로드할 수 없습니다.",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224483227212",
-   "title": "[React.js] React.memo",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224478739867",
-   "title": "[react.js] js, jsx 파일로 분리 ?",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224477717976",
-   "title": "[react.js] vite github deploy",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224477702752",
-   "title": "[react.js] 라이브러리 찾다가... 😅",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224475880368",
-   "title": "[react.js] Zustand",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224475861336",
-   "title": "[react.js] Context",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224475406997",
-   "title": "[react] useReducer  사용하는 주된 이유",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224470291271",
-   "title": "[react.js][link] useState 대신 useRef를 사용해야 하는 경우",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224470093528",
-   "title": "[react.js] vite 프록시 설정",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224468123273",
-   "title": "[html,js,css] html-midi-viewer/piano",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224463185732",
-   "title": "[html,js,css] DOM 트리",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224462682988",
-   "title": "[project][web] Elements 카드 게임",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224455617133",
-   "title": "[js] result.replaceChildren();",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224453883183",
-   "title": "<html lang=\"ko\">",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224425827373",
-   "title": "[node.js] Jupyter Notebook 커널(ijavascript) 설치 및 트러블슈팅 가이드",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224424727628",
-   "title": "[node.js] Jupyter Notebook Node.js 커널 설치 가이드",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224418522437",
-   "title": "[node.js] chzzk chat test",
-   "category": "Web",
-   "date": null
-  },
-  {
-   "logNo": "224416252318",
-   "title": "[design][node.js] chatting",
-   "category": "Web",
+   "logNo": "224403657086",
+   "title": "[etc] synchronous, asynchronous",
+   "category": "기타",
    "date": null
   },
   {
@@ -3005,597 +3593,21 @@
    "date": null
   },
   {
-   "logNo": "224531401628",
-   "title": "Adobe Creative Cloud 설치 중 흰 화면(빈 화면) 멈춤 현상 해결 방법",
-   "category": "Util",
+   "logNo": "224403576904",
+   "title": "[etc] JSONPlaceholder - Free Fake REST API",
+   "category": "기타",
    "date": null
   },
   {
-   "logNo": "224526212898",
-   "title": "Docker",
-   "category": "Util",
+   "logNo": "224403566620",
+   "title": "[youtube] GPT-6 Astra",
+   "category": "AI",
    "date": null
   },
   {
-   "logNo": "224514455450",
-   "title": "윈도우11 화면 캡쳐 -> 영상/GIF",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224514435215",
-   "title": "ffmpeg을 활용해 창만 따로 캡쳐 가능함?",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224513439997",
-   "title": "윈도우 11 12월 업데이트 KB5143579 KB5137299 내용과 출처 정리",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224513427962",
-   "title": "Adobe 삭제 안될 때 Creative Cloud Cleaner Tool 해결 정리 (PC)",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224501046450",
-   "title": "파워셸로 블로그 카드 이미지 만들기 정리",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224500959081",
-   "title": "OpenCode로 블로그 작성하기",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224500939598",
-   "title": "윈도우11 파일 확장자 표시 방법 정리",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224500894306",
-   "title": "OpenCode로 네이버 블로그 쓰는 방법 정리",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224499440492",
-   "title": "한컴독스",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224499436527",
-   "title": "한컴오피스 설치가 원활하게 진행되지 않을 때",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224483458982",
-   "title": "[powershell] OpenCode가 PowerShell에서 안 될 때",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224479194206",
-   "title": "[PowerShell] 에서 pip install 할 때 설치 과정 로그가 안 보일 때",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224469153844",
-   "title": "[github] Git 및 GitHub CLI 설정 및 초기화 가이드",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224465918210",
-   "title": "[Github][CLI] 대화형 인터페이스(Interactive)로 생성",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224465913283",
-   "title": "[Github][CLI] 현재 디렉터리의 코드를 새 비공개 저장소로 올릴 때",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224465662497",
-   "title": "[git] git log --oneline",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224460194554",
-   "title": "[github] t20261031PM0405",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224460091680",
-   "title": "[util][link] VARO SW | Magnetic Keyboard & Hall Effect Driver",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224459222846",
-   "title": "[etc] .DS-Store 제거 및 Git 제외",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224424423538",
-   "title": "[util] Installing MariaDB with Winget",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224422484479",
-   "title": "[util] winget install script (txt file read)",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224422471679",
-   "title": "[util] winget install script",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224417704088",
-   "title": "[Github] Wiki",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224417689142",
-   "title": "[util] Ableton Live 12",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224417685483",
-   "title": "[util] 반디캠2024",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224417682121",
-   "title": "[util] atomic parsley",
-   "category": "Util",
-   "date": null
-  },
-  {
-   "logNo": "224515695193",
-   "title": "flutter - spring",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224515608779",
-   "title": "flutter - Main.dart",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224515471473",
-   "title": "flutter - GestureDetector를 사용하는 이유",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224515392006",
-   "title": "flutter - photo list (dio)",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224515375514",
-   "title": "flutter - photo list",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224515327525",
-   "title": "VSCODE  Ctrl+S만 누르면 망가지는 Flutter 위젯 들여쓰기 멈추는 법",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224515306861",
-   "title": "flutter - todo test",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224512546166",
-   "title": "flutter - Todo03.dart",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224512481013",
-   "title": "flutter - Todo02.dart",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224512412274",
-   "title": "flutter - Todo01.dart",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224512282359",
-   "title": "flutter - fruit03_update.dart",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224512191191",
-   "title": "flutter - flutter02.dart",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224512097333",
-   "title": "flutter - fruit01.dart",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224507079879",
-   "title": "flutter - ListView",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224507004514",
-   "title": "flutter - GestureDetector",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224506974860",
-   "title": "flutter drawer - color",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224506968702",
-   "title": "flutter - Stack",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224506947120",
-   "title": "flutter - drawer",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224506937130",
-   "title": "flutter - Counter",
-   "category": "Flutter",
-   "date": null
-  },
-  {
-   "logNo": "224510993904",
-   "title": "[Idea Sketch] Direct Publishing from Word & Hangul to Naver Blog Without Formatting Loss",
-   "category": "Idea",
-   "date": null
-  },
-  {
-   "logNo": "224490168039",
-   "title": "[.md] Test Results for OpenCode Used in the music-lab Project",
-   "category": "Idea",
-   "date": null
-  },
-  {
-   "logNo": "224483485814",
-   "title": "[project][test] screenshot to text",
-   "category": "Idea",
-   "date": null
-  },
-  {
-   "logNo": "224479042833",
-   "title": "[PLAN] 웹 스크래핑을 활용한 실시간 동적 RSS XML 피드 생성 서버",
-   "category": "Idea",
-   "date": null
-  },
-  {
-   "logNo": "224468391480",
-   "title": "[PRD] PitchFlow ( YIN 알고리즘 기반 97건반 실시간 피치 & MIDI 폭포수 시각화 툴 )",
-   "category": "Idea",
-   "date": null
-  },
-  {
-   "logNo": "224468386854",
-   "title": "[PRD] 데스크톱 라이브 뉴스 팝업 알림 서비스: FlashNews Desktop",
-   "category": "Idea",
-   "date": null
-  },
-  {
-   "logNo": "224468385937",
-   "title": "[PRD] Product Requirement Document",
-   "category": "Idea",
-   "date": null
-  },
-  {
-   "logNo": "224465558884",
-   "title": "[project] Screenshot to Text",
-   "category": "Idea",
-   "date": null
-  },
-  {
-   "logNo": "224463243041",
-   "title": "[design] 모션 그래픽 설계 과정 (예시 프로젝트)",
-   "category": "Idea",
-   "date": null
-  },
-  {
-   "logNo": "224459939025",
-   "title": "[project][web_bms_editor] readme.md",
-   "category": "Idea",
-   "date": null
-  },
-  {
-   "logNo": "224459937113",
-   "title": "[project][web_bms_editor]  현재 개발 내역 (test)",
-   "category": "Idea",
-   "date": null
-  },
-  {
-   "logNo": "224459927114",
-   "title": "[project][blog] API Specification (Posts & Members)",
-   "category": "Idea",
-   "date": null
-  },
-  {
-   "logNo": "224525499834",
-   "title": "Reminiscence - Talesweaver ( Qwerty/Virtual Piano 악보 )",
-   "category": "qwertypiano",
-   "date": null
-  },
-  {
-   "logNo": "224519089723",
-   "title": "qwerty piano",
-   "category": "qwertypiano",
-   "date": null
-  },
-  {
-   "logNo": "224493313054",
-   "title": "[AGENTS.md] 쿼티 피아노 악보 변환",
-   "category": "qwertypiano",
-   "date": null
-  },
-  {
-   "logNo": "224487987803",
-   "title": "[LINK] QWERTY Sheets & Virtual Piano Sheets - PianoGlow",
-   "category": "qwertypiano",
-   "date": null
-  },
-  {
-   "logNo": "224480453671",
-   "title": "[qwerty piano] Loop Midi / util",
-   "category": "qwertypiano",
-   "date": null
-  },
-  {
-   "logNo": "224461091955",
-   "title": "[qwerty piano][sheet] LEE HI - 한숨 BREATHE",
-   "category": "qwertypiano",
-   "date": null
-  },
-  {
-   "logNo": "224461072695",
-   "title": "[qwerty piano] sheets - Main Repository",
-   "category": "qwertypiano",
-   "date": null
-  },
-  {
-   "logNo": "224460026887",
-   "title": "[project][web] qwerty piano music sheet view/play",
-   "category": "qwertypiano",
-   "date": null
-  },
-  {
-   "logNo": "224459972744",
-   "title": "[project][midi to VP] group note",
-   "category": "qwertypiano",
-   "date": null
-  },
-  {
-   "logNo": "224459967029",
-   "title": "[project] MIDI to Virtual Piano converter (qwerty)",
-   "category": "qwertypiano",
-   "date": null
-  },
-  {
-   "logNo": "224514421872",
-   "title": "helloworld - blink text (delay)",
-   "category": "Design",
-   "date": null
-  },
-  {
-   "logNo": "224514387014",
-   "title": "Canvas, Hello, world ! - HTML, JS, CSS",
-   "category": "Design",
-   "date": null
-  },
-  {
-   "logNo": "224513456734",
-   "title": "AI 간단한 모션 그래픽 텍스트 애니메이션  영상 만들기",
-   "category": "Design",
-   "date": null
-  },
-  {
-   "logNo": "224469305052",
-   "title": "[design] KR_google_fonts_woff2",
-   "category": "Design",
-   "date": null
-  },
-  {
-   "logNo": "224463240554",
-   "title": "[design] 모션 그래픽 설계 과정",
-   "category": "Design",
-   "date": null
-  },
-  {
-   "logNo": "224417688042",
-   "title": "[ffmpeg] mp4 > gif (scale=1080)",
-   "category": "Design",
-   "date": null
-  },
-  {
-   "logNo": "224414601000",
-   "title": "[ffmpeg][error] Could not enumerate audio only devices",
-   "category": "Design",
-   "date": null
-  },
-  {
-   "logNo": "224532674263",
-   "title": "듀로(Duro) 서스테인 페달(주로 DSP-3 모델)도 M-Audio Keystation 49와 호환?",
-   "category": "음악",
-   "date": null
-  },
-  {
-   "logNo": "224498129052",
-   "title": "[SUNO] Bridge",
-   "category": "음악",
-   "date": null
-  },
-  {
-   "logNo": "224498118315",
-   "title": "[LAB] Listening to Chords Without MIDI: How Mic Pitch Detection Actually Works",
-   "category": "음악",
-   "date": null
-  },
-  {
-   "logNo": "224462738207",
-   "title": "Still Learning",
-   "category": "음악",
-   "date": null
-  },
-  {
-   "logNo": "224462711505",
-   "title": "BrainFlow",
-   "category": "음악",
-   "date": null
-  },
-  {
-   "logNo": "224404388911",
-   "title": "[vst] velvet guitars fragment",
-   "category": "음악",
-   "date": null
-  },
-  {
-   "logNo": "224535428453",
-   "title": "web_bms_editor",
-   "category": "BMS",
-   "date": null
-  },
-  {
-   "logNo": "224535393603",
-   "title": "uBMSC3 MIDI + WAV / SoundFont 가져오기 기능",
-   "category": "BMS",
-   "date": null
-  },
-  {
-   "logNo": "224535392094",
-   "title": "uBMSC_Pattern 에디터 개선 작업 정리",
-   "category": "BMS",
-   "date": null
-  },
-  {
-   "logNo": "224535416717",
-   "title": "악기 분리 테스트",
-   "category": "Music",
-   "date": null
-  },
-  {
-   "logNo": "224535400993",
-   "title": "SF2 사운드폰트 링크 모음",
-   "category": "Music",
-   "date": null
-  },
-  {
-   "logNo": "224535382528",
-   "title": "Ableton Live 내장 Grand Piano → SoundFont 2 변환",
-   "category": "Music",
-   "date": null
-  },
-  {
-   "logNo": "224492978986",
-   "title": "[AGENTS.md] freetempo 2",
-   "category": "freetempo",
-   "date": null
-  },
-  {
-   "logNo": "224486965332",
-   "title": "[project][freetempo] 20261122PM0115",
-   "category": "freetempo",
-   "date": null
-  },
-  {
-   "logNo": "224460023365",
-   "title": "[project][web] BMS - freetempo mode",
-   "category": "freetempo",
-   "date": null
-  },
-  {
-   "logNo": "224532664864",
-   "title": "C++ hello world",
-   "category": "C++",
-   "date": null
-  },
-  {
-   "logNo": "224532661854",
-   "title": "C++ Visual Code 환경 설정하기",
-   "category": "C++",
-   "date": null
-  },
-  {
-   "logNo": "224518974091",
-   "title": "security board",
-   "category": "board",
-   "date": null
-  },
-  {
-   "logNo": "224504994721",
-   "title": "Security Board - init (Next.js,Spring)",
-   "category": "board",
-   "date": null
-  },
-  {
-   "logNo": "224535607477",
-   "title": "JSP & Servlet",
-   "category": "JSP",
-   "date": null
-  },
-  {
-   "logNo": "224535412570",
-   "title": "시큐어 코딩 SQL Injection 정리",
-   "category": "Secure",
-   "date": null
-  },
-  {
-   "logNo": "224532667034",
-   "title": "C# hello world",
-   "category": "CSHARP",
-   "date": null
-  },
-  {
-   "logNo": "224519064279",
-   "title": "neon project",
-   "category": "neon",
+   "logNo": "224403562425",
+   "title": "[AI] Stitch - Design with AI",
+   "category": "AI",
    "date": null
   }
  ]
