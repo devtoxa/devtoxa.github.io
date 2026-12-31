@@ -60,6 +60,20 @@ def clean(text):
     return re.sub(r"\s+", " ", html.unescape(text)).strip()
 
 
+def clean_title(title):
+    """List cards carry title + excerpt + date + comment count in one
+    anchor. Keep only the title part; a trailing ... marks truncation."""
+    title = clean(title)
+    title = re.sub(r"\s*20\d\d\.\s*\d{1,2}\.\s*\d{1,2}\.\s*댓글수\s*\d+\s*$",
+                   "", title)
+    title = re.sub(r"\s*댓글수\s*\d+\s*$", "", title)
+    title = re.sub(r"\s*\d+\s*(분|시간|일)\s*전\s*$", "", title)
+    m = re.search(r"(\.\.\.|…)", title)
+    if m and m.end() < len(title):
+        title = title[:m.end()]
+    return title.strip()
+
+
 # ---------------------------------------------------------------- RSS
 def parse_rss(raw):
     root = ET.fromstring(raw)
@@ -140,10 +154,10 @@ def parse_list_page(raw, today=None):
         log_no, inner = m.group(1), m.group(2)
         seg_end = anchors[i + 1].start() if i + 1 < len(anchors) else len(text)
         segment = text[m.start():min(seg_end, m.start() + 4000)]
-        title = clean(inner)
+        title = clean_title(inner)
         attr = re.search(r'title="([^"]+)"', m.group(0))
-        if attr and len(clean(attr.group(1))) > len(title):
-            title = clean(attr.group(1))
+        if attr and len(clean_title(attr.group(1))) > len(title):
+            title = clean_title(attr.group(1))
         when = None
         dm = re.search(r"(20\d\d)\.\s*(\d{1,2})\.\s*(\d{1,2})\.", segment)
         if dm:
@@ -394,13 +408,18 @@ def main():
         posts = []
         for log_no, (cat, item) in crawled.items():
             old = old_posts.get(log_no)
-            title = item["title"]
-            if old and (not title or title.endswith(("…", "..."))
-                        or old["title"].startswith(title.rstrip("…."))):
+            title = clean_title(item["title"])
+            truncated = (not title or title.endswith(("…", "..."))
+                         or "댓글수" in title)
+            if old and "댓글수" not in old["title"] and (
+                    truncated or old["title"].startswith(title.rstrip("…."))
+                    or title.startswith(old["title"][:20])):
                 title = old["title"]
+                truncated = False
             if log_no in rss_by_id and rss_by_id[log_no]["title"]:
                 title = rss_by_id[log_no]["title"]
-            if (not title or title.endswith(("…", "..."))) and not args.rss_file:
+                truncated = False
+            if truncated and not args.rss_file:
                 title = post_title(log_no) or title
             path = (f"{cat['parentName']} > {cat['name']}"
                     if cat.get("parentName") else cat["name"])
@@ -461,7 +480,10 @@ def main():
     for c in state["categories"]:
         c["count"] = c.get("count")
     counts = Counter(p["category"] for p in state["posts"])
-    print(f"archive posts: {len(state['posts'])}, sections: {len(counts)}")
+    junk = sum(1 for p in state["posts"]
+               if "댓글수" in p["title"] or p["title"].endswith(("…", "...")))
+    print(f"archive posts: {len(state['posts'])}, sections: {len(counts)}, "
+          f"unclean titles: {junk}")
     for name, n in counts.most_common():
         print(f"  {name} ({n})")
     for line in changes[:80]:
