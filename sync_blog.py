@@ -303,12 +303,14 @@ def main():
                       f"parsed {len(parsed)}")
                 if len(parsed) > len(home):
                     home = parsed
-                if len(parsed) < 10 and b"categoryNo" in raw:
+                if len(parsed) < 10:
                     text = raw.decode("utf-8", "ignore")
-                    for m in list(re.finditer(r"categoryNo", text))[:3]:
-                        snip = clean(text[max(0, m.start() - 120):
-                                          m.start() + 160])
-                        print(f"  categoryNo context: {snip[:280]}")
+                    for kw in ("iframe", "카테고리", "category"):
+                        hits = list(re.finditer(re.escape(kw), text))[:2]
+                        for m in hits:
+                            snip = clean(text[max(0, m.start() - 80):
+                                              m.start() + 200])
+                            print(f"  {kw} context: {snip[:280]}")
             except Exception as e:  # noqa: BLE001
                 print(f"category source failed {url[:80]}: {e}")
             if len(home) >= 10:
@@ -393,9 +395,16 @@ def main():
                                        parent_arg=cat["no"])
                 if (cat.get("count") or 0) >= 32 and \
                         len(items) < (cat.get("count") or 0) * 0.5:
-                    print("  parent crawl too small; aborting rebuild")
-                    ok = False
-                    break
+                    print(f"  [{cat['name']} direct] parent crawl partial "
+                          f"({len(items)}); keeping known direct posts")
+                    for old_post in state["posts"]:
+                        if old_post.get("categoryNo") == cat["no"] and \
+                                old_post["logNo"] not in found:
+                            found[old_post["logNo"]] = (cat, {
+                                "logNo": old_post["logNo"],
+                                "title": old_post["title"],
+                                "date": old_post.get("date"),
+                                "hidden": False})
                 direct = [p for p in items if p["logNo"] not in found]
                 print(f"  [{cat['name']} direct] crawled {len(items)}, "
                       f"direct {len(direct)} / gap {gap}")
