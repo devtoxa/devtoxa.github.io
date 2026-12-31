@@ -305,12 +305,10 @@ def main():
                     home = parsed
                 if len(parsed) < 10:
                     text = raw.decode("utf-8", "ignore")
-                    for kw in ("iframe", "카테고리", "category"):
-                        hits = list(re.finditer(re.escape(kw), text))[:2]
-                        for m in hits:
-                            snip = clean(text[max(0, m.start() - 80):
-                                              m.start() + 200])
-                            print(f"  {kw} context: {snip[:280]}")
+                    m = re.search(r"전체 카테고리|parentcategoryno", text)
+                    if m:
+                        snip = text[m.start():m.start() + 2500]
+                        print(f"  sidebar raw: {snip!r}")
             except Exception as e:  # noqa: BLE001
                 print(f"category source failed {url[:80]}: {e}")
             if len(home) >= 10:
