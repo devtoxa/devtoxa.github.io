@@ -40,12 +40,19 @@ PAGE_SIZE = 16
 
 
 def fetch(url):
-    req = urllib.request.Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (compatible; devtoxa-blog-sync/1.0)",
-        "Accept-Language": "ko-KR,ko;q=0.9",
-    })
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read()
+    last = None
+    for attempt in range(3):
+        req = urllib.request.Request(url, headers={
+            "User-Agent": "Mozilla/5.0 (compatible; devtoxa-blog-sync/1.0)",
+            "Accept-Language": "ko-KR,ko;q=0.9",
+        })
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except Exception as e:  # noqa: BLE001 - retry transient reads
+            last = e
+            time.sleep(1 + attempt)
+    raise last
 
 
 def clean(text):
@@ -107,7 +114,8 @@ def parse_categories(raw):
         add(m.group(2), m.group(1))
     # Anchors: ...categoryNo=126... >AI (136)</a>  (count may be a child span)
     for m in re.finditer(
-            r'categoryNo=(\d+)[^>]*>(.*?)</a>', text, re.S):
+            r'href="[^"]*PostList\.naver[^"]*categoryNo=(\d+)[^"]*"[^>]*>(.*?)</a>',
+            text, re.S):
         inner = m.group(2)
         if len(inner) < 200:
             add(m.group(1), inner)
@@ -115,10 +123,10 @@ def parse_categories(raw):
 
 
 # ------------------------------------------------------ category pages
-def list_url(no, parent, page):
+def list_url(no, parent_arg, page):
     return (f"https://blog.naver.com/PostList.naver?blogId={BLOG_ID}"
             f"&from=postList&categoryNo={no}"
-            f"&parentCategoryNo={parent or ''}&currentPage={page}")
+            f"&parentCategoryNo={parent_arg or ''}&currentPage={page}")
 
 
 def parse_list_page(raw, today=None):
@@ -159,13 +167,13 @@ def parse_list_page(raw, today=None):
     return [p for p in posts.values() if not p["hidden"]]
 
 
-def crawl_category(cat, expected, fetch_page):
+def crawl_category(cat, expected, fetch_page, parent_arg=""):
     """All public posts in one category, newest first."""
     seen, posts = set(), []
     max_pages = (expected // PAGE_SIZE + 3) if expected else 60
     for page in range(1, max_pages + 1):
         try:
-            items = parse_list_page(fetch_page(cat, page))
+            items = parse_list_page(fetch_page(cat, page, parent_arg))
         except Exception as e:  # noqa: BLE001
             print(f"  crawl failed {cat['name']} p{page}: {e}")
             break
@@ -271,11 +279,18 @@ def main():
     if args.home_file:
         home = parse_categories(Path(args.home_file).read_bytes())
     else:
-        for url in HOME_URLS:
+        sources = [list_url(0, "", 1)] + HOME_URLS
+        for url in sources:
             try:
-                home = parse_categories(fetch(url))
+                raw = fetch(url)
+                parsed = parse_categories(raw)
+                print(f"category source {url[:80]}: {len(raw)} bytes, "
+                      f"categoryNo x{raw.count(b'categoryNo')}, "
+                      f"parsed {len(parsed)}")
+                if len(parsed) > len(home):
+                    home = parsed
             except Exception as e:  # noqa: BLE001
-                print(f"home fetch failed {url}: {e}")
+                print(f"category source failed {url[:80]}: {e}")
             if len(home) >= 10:
                 break
     known = {c["no"]: c for c in state["categories"] if c.get("no")}
@@ -329,8 +344,8 @@ def main():
     if need_crawl and state["categories"]:
         parents = {c["parent"] for c in state["categories"] if c.get("parent")}
         leaves = [c for c in state["categories"] if c["no"] not in parents]
-        fetch_page = lambda cat, page: fetch(  # noqa: E731
-            list_url(cat["no"], cat.get("parent"), page))
+        fetch_page = lambda cat, page, parent_arg="": fetch(  # noqa: E731
+            list_url(cat["no"], parent_arg, page))
         found = {}
         ok = True
         for cat in leaves:
@@ -359,9 +374,11 @@ def main():
                 if gap == known_direct and (cat.get("count") or 0) > 64:
                     # Only scan the newest pages for a new direct post.
                     items = crawl_category({**cat, "count": PAGE_SIZE * 2},
-                                           PAGE_SIZE * 2, fetch_page)
+                                           PAGE_SIZE * 2, fetch_page,
+                                           parent_arg=cat["no"])
                 else:
-                    items = crawl_category(cat, cat.get("count"), fetch_page)
+                    items = crawl_category(cat, cat.get("count"), fetch_page,
+                                           parent_arg=cat["no"])
                 direct = [p for p in items if p["logNo"] not in found]
                 print(f"  [{cat['name']} direct] crawled {len(items)}, "
                       f"direct {len(direct)} / gap {gap}")
